@@ -502,7 +502,6 @@
     <string name="settings_startup_last_watched_live">Reproducir el último canal visto</string>
     <string name="nav_epg">Guía</string>
     <string name="nav_downloads">Descargas</string>
-    <string name="nav_plugins">Complementos</string>
     <string name="nav_settings">Ajustes</string>
     <string name="settings_overview_title">Centro de control</string>
     <string name="settings_overview_subtitle">Revisa de un vistazo tu proveedor, protección y configuración de reproducción.</string>
@@ -860,8 +859,6 @@
     <string name="settings_theme_rose">Rosa</string>
     <string name="settings_theme_amoled_black">Negro AMOLED</string>
     <string name="settings_theme_vintage">Vintage</string>
-    <string name="nav_addons">Complementos de Stremio</string>
-    <string name="nav_extensions">Extensiones</string>
 
     <string name="settings_sports_event_source">Fuente de eventos deportivos</string>
     <string name="settings_sports_event_source_automatic">Automático</string>

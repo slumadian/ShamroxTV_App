@@ -341,6 +341,5 @@
     <string name="nav_vod">VOD</string>
     <string name="torrent_playback_start_failed">टोरेंट प्लेबैक शुरू नहीं हो सका। कृपया फिर से कोशिश करें।</string>
     <string name="torrent_storage_check_failed">उपलब्ध स्टोरेज की जाँच नहीं हो सकी। टोरेंट प्लेबैक सुरक्षित रूप से जारी नहीं रह सकता।</string>
-    <string name="nav_extensions">एक्सटेंशन</string>
     <string name="nav_sports">खेल</string>
 </resources>

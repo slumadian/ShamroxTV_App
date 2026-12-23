@@ -50,7 +50,7 @@ data class StremioStream(
         }
 }
 
-/** Builds the URL passed to a scheme-owning playback plugin for this torrent stream. */
+/** Builds the magnet URI for this torrent stream. */
 fun StremioStream.toMagnetUri(): String? {
     val hash = infoHash?.trim()?.takeIf(BTIH_PATTERN::matches)
     if (hash != null) {

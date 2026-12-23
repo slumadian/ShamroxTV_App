@@ -33,24 +33,5 @@
   <string name="download_resume">계속</string>
   <string name="download_delete">삭제</string>
   <string name="downloads_resumed">다운로드가 다시 시작되었습니다</string>
-  <string name="extensions_tab_plugins">플러그인</string>
-  <string name="extensions_tab_stremio_addons">Stremio 애드온</string>
-  <string name="plugins_add">플러그인 추가</string>
-  <string name="plugins_refresh">설치된 플러그인 확인</string>
-  <string name="plugins_installed_count">플러그인 · %1$d개 설치됨</string>
-  <string name="plugins_configure">설정</string>
-    <string name="extensions_title">확장 기능</string>
-    <string name="plugins_section_description">동반 Android 앱으로 Sokatito에 기능을 추가하세요.</string>
-    <string name="plugins_install_url">URL에서 플러그인 설치</string>
-    <string name="plugins_install_file">플러그인 APK 설치</string>
-    <string name="plugins_install_hint">APK 파일 또는 직접 APK 다운로드 링크를 사용하세요. Stremio 애드온 매니페스트 URL은 Stremio 애드온 탭을 사용하세요.</string>
-    <string name="plugins_empty_title">설치된 플러그인 없음</string>
-    <string name="plugins_empty_description">호환되는 Sokatito 동반 앱을 설치하거나, Sokatito 외부에서 설치한 플러그인을 다시 확인하세요.</string>
-    <string name="plugins_provider_sources_count">사용 가능한 공급자 소스 %1$d개</string>
-    <string name="plugins_details">세부 정보</string>
-    <string name="plugins_hide_details">세부 정보 숨기기</string>
-    <string name="plugins_back_to_plugins">플러그인으로 돌아가기</string>
-    <string name="plugins_refresh_configuration">새로고침</string>
-    <string name="plugins_save_configuration">저장</string>
 <string name="welcome_dont_ask_again">다시 묻지 않기</string>
 </resources>

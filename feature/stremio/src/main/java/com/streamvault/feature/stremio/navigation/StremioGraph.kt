@@ -23,7 +23,6 @@ import com.streamvault.feature.stremio.R
 fun NavGraphBuilder.registerStremioGraph(
     navController: NavHostController,
     actions: NavigationActions,
-    onTopLevelDestinationRequested: (AppDestination) -> Unit,
     scaffold: StremioScaffoldContent
 ) {
     composable(StremioRoutePatterns.ADDONS) {
@@ -31,12 +30,9 @@ fun NavGraphBuilder.registerStremioGraph(
             scaffold = scaffold,
             onOpenSettings = { actions.navigate(AppDestination.Settings()) },
             title = stringResource(R.string.extensions_title),
-            showExtensionsTabs = true,
-            onNavigateToPlugins = { onTopLevelDestinationRequested(AppDestination.Plugins) },
             content = {
                 AddonsScreen(
                     scaffold = scaffold,
-                    onNavigateToPlugins = { onTopLevelDestinationRequested(AppDestination.Plugins) },
                     onOpenBrowse = { navController.navigate(StremioRoutePatterns.BROWSE) }
                 )
             }

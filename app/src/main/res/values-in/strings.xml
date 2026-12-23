@@ -288,6 +288,5 @@
     <string name="download_play_local">Putar</string>
     <string name="torrent_playback_start_failed">Pemutaran torrent tidak dapat dimulai. Silakan coba lagi.</string>
     <string name="torrent_storage_check_failed">Penyimpanan yang tersedia tidak dapat diperiksa. Pemutaran torrent tidak dapat dilanjutkan dengan aman.</string>
-    <string name="nav_extensions">Ekstensi</string>
     <string name="nav_sports">Olahraga</string>
 </resources>

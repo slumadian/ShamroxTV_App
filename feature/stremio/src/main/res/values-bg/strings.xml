@@ -11,8 +11,6 @@
     <string name="stremio_media_series">Сериали</string>
     <string name="stremio_continue_watching">Продължи гледането</string>
     <string name="stremio_cancel">Отказ</string>
-  <string name="extensions_tab_plugins">Приставки</string>
-  <string name="extensions_tab_stremio_addons">Добавки за Stremio</string>
   <string name="stremio_add">Добавяне на добавка за Stremio</string>
   <string name="stremio_installed_count">Добавки за Stremio · %1$d инсталирани</string>
     <string name="stremio_item_find_streams">Намери източници</string>

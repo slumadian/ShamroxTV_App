@@ -11,8 +11,6 @@
     <string name="stremio_media_series">剧集</string>
     <string name="stremio_continue_watching">继续观看</string>
     <string name="stremio_cancel">取消</string>
-  <string name="extensions_tab_plugins">插件</string>
-  <string name="extensions_tab_stremio_addons">Stremio 扩展</string>
   <string name="stremio_add">添加 Stremio 扩展</string>
   <string name="stremio_installed_count">Stremio 扩展 · 已安装 %1$d 个</string>
     <string name="stremio_item_find_streams">查找播放源</string>

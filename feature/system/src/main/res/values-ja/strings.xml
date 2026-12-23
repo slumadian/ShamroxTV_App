@@ -33,24 +33,5 @@
   <string name="download_resume">再開</string>
   <string name="download_delete">削除</string>
   <string name="downloads_resumed">ダウンロードを再開しました</string>
-  <string name="extensions_tab_plugins">プラグイン</string>
-  <string name="extensions_tab_stremio_addons">Stremioアドオン</string>
-  <string name="plugins_add">プラグインを追加</string>
-  <string name="plugins_refresh">インストール済みプラグインを確認</string>
-  <string name="plugins_installed_count">プラグイン · %1$d個インストール済み</string>
-  <string name="plugins_configure">設定</string>
-    <string name="extensions_title">拡張機能</string>
-    <string name="plugins_section_description">AndroidコンパニオンアプリでSokatitoに機能を追加できます。</string>
-    <string name="plugins_install_url">URLからプラグインをインストール</string>
-    <string name="plugins_install_file">プラグインAPKをインストール</string>
-    <string name="plugins_install_hint">APKファイルまたは直接のAPKダウンロードリンクを使用してください。StremioアドオンのマニフェストURLには、Stremioアドオンタブを使用してください。</string>
-    <string name="plugins_empty_title">プラグインがインストールされていません</string>
-    <string name="plugins_empty_description">対応するSokatitoコンパニオンアプリをインストールするか、Sokatito外でインストールしたプラグインを再確認してください。</string>
-    <string name="plugins_provider_sources_count">%1$d個のプロバイダーソースが利用可能</string>
-    <string name="plugins_details">詳細</string>
-    <string name="plugins_hide_details">詳細を非表示</string>
-    <string name="plugins_back_to_plugins">プラグインに戻る</string>
-    <string name="plugins_refresh_configuration">更新</string>
-    <string name="plugins_save_configuration">保存</string>
 <string name="welcome_dont_ask_again">今後確認しない</string>
 </resources>

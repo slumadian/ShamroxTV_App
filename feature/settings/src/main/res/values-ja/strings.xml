@@ -502,7 +502,6 @@
     <string name="settings_startup_last_watched_live">最後に視聴したライブチャンネルを再生</string>
     <string name="nav_epg">ガイド</string>
     <string name="nav_downloads">ダウンロード</string>
-    <string name="nav_plugins">プラグイン</string>
     <string name="nav_settings">設定</string>
     <string name="settings_overview_title">コントロールセンター</string>
     <string name="settings_overview_subtitle">プロバイダー、保護、再生設定をひと目で確認できます。</string>
@@ -862,8 +861,6 @@
     <string name="settings_theme_rose">ローズ</string>
     <string name="settings_theme_amoled_black">AMOLED ブラック</string>
     <string name="settings_theme_vintage">ヴィンテージ</string>
-    <string name="nav_addons">Stremioアドオン</string>
-    <string name="nav_extensions">拡張機能</string>
 
     <string name="settings_sports_event_source">スポーツイベントの情報源</string>
     <string name="settings_sports_event_source_automatic">自動</string>

@@ -19,12 +19,9 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.tv.material3.MaterialTheme
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.streamvault.core.ui.theme.StreamVaultTheme
-import com.streamvault.feature.system.api.InstalledStreamVaultPlugin
 import com.streamvault.feature.system.api.SystemScaffoldContent
 import com.streamvault.feature.system.presentation.downloads.DownloadsContent
 import com.streamvault.feature.system.presentation.downloads.DownloadsUiState
-import com.streamvault.feature.system.presentation.plugins.PluginsActions
-import com.streamvault.feature.system.presentation.plugins.PluginsContent
 import com.streamvault.feature.system.presentation.welcome.WelcomeContent
 import org.junit.Rule
 import org.junit.Test
@@ -97,55 +94,7 @@ class SystemPresentationVariantTest {
             .assertHasClickAction()
     }
 
-    @Test
-    fun pluginsRetainAccessibleActionsInRtlAndLargeFontWithAnimationsPaused() {
-        composeRule.mainClock.autoAdvance = false
-        composeRule.setContent {
-            CompositionLocalProvider(
-                LocalLayoutDirection provides LayoutDirection.Rtl,
-                LocalDensity provides Density(density = 1f, fontScale = 1.3f),
-            ) {
-                StreamVaultTheme {
-                    MaterialTheme {
-                        PluginsContent(
-                            uiState = com.streamvault.feature.system.presentation.plugins.PluginsUiState(
-                                isLoading = false,
-                            ),
-                            scaffold = testScaffold,
-                            showInstallUrlDialog = false,
-                            onShowInstallUrlDialog = {},
-                            onDismissInstallUrlDialog = {},
-                            onInstallFromFile = {},
-                            actions = noOpPluginActions,
-                        )
-                    }
-                }
-            }
-        }
-
-        composeRule.onNodeWithText("No plugins installed")
-            .assertIsDisplayed()
-        composeRule.onNode(hasText("Check installed plugins") and hasClickAction())
-            .assertIsDisplayed()
-            .assertHasClickAction()
-    }
-
     private val testScaffold: SystemScaffoldContent = { _, _, _, _, _, content ->
         Column(modifier = Modifier.fillMaxSize()) { content() }
     }
-
-    private val noOpPluginActions = PluginsActions(
-        onUpdateInstallUrl = {},
-        onInstallFromLocalUri = {},
-        onInstallFromUrl = {},
-        onRefreshPlugins = {},
-        onSetPluginEnabled = { _: InstalledStreamVaultPlugin, _: Boolean -> },
-        onOpenPluginConfiguration = {},
-        onClosePluginConfiguration = {},
-        onRefreshPluginConfiguration = {},
-        onSavePluginConfiguration = {},
-        onUpdateConfigurationValue = { _, _ -> },
-        onRunConfigurationAction = {},
-        onClearMessage = {},
-    )
 }

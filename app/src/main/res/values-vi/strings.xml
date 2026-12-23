@@ -288,6 +288,5 @@
     <!-- M2: Google Drive backup sync -->
     <string name="torrent_playback_start_failed">Không thể bắt đầu phát torrent. Vui lòng thử lại.</string>
     <string name="torrent_storage_check_failed">Không thể kiểm tra dung lượng lưu trữ còn trống. Không thể tiếp tục phát torrent một cách an toàn.</string>
-    <string name="nav_extensions">Tiện ích mở rộng</string>
     <string name="nav_sports">Thể thao</string>
 </resources>

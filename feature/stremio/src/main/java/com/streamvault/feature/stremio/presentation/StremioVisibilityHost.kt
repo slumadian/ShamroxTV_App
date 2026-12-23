@@ -16,7 +16,6 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.streamvault.core.navigation.AppDestination
 import com.streamvault.core.ui.components.shell.ExtensionsEmptyState
-import com.streamvault.core.ui.components.shell.ExtensionsSectionTabs
 import com.streamvault.core.ui.interaction.TvButton
 import androidx.tv.material3.ButtonDefaults
 import androidx.tv.material3.Text
@@ -27,8 +26,6 @@ import com.streamvault.feature.stremio.api.StremioScaffoldContent
 internal fun StremioVisibilityHost(
     scaffold: StremioScaffoldContent,
     title: String,
-    showExtensionsTabs: Boolean = false,
-    onNavigateToPlugins: () -> Unit = {},
     onOpenSettings: () -> Unit,
     content: @Composable (StremioVisibilityState) -> Unit,
     viewModel: StremioVisibilityViewModel = hiltViewModel()
@@ -39,14 +36,6 @@ internal fun StremioVisibilityHost(
     } else {
         scaffold(AppDestination.Addons, title, null, false, true, true) {
             Column(Modifier.fillMaxSize(), verticalArrangement = Arrangement.spacedBy(20.dp)) {
-                if (showExtensionsTabs) {
-                    ExtensionsSectionTabs(
-                        selectedIndex = 1,
-                        pluginsLabel = stringResource(R.string.extensions_tab_plugins),
-                        stremioAddonsLabel = stringResource(R.string.extensions_tab_stremio_addons),
-                        onTabSelected = { if (it == 0) onNavigateToPlugins() }
-                    )
-                }
                 if (state.hidden == null) {
                     Box(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {
                         CircularProgressIndicator()

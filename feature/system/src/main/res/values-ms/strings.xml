@@ -33,25 +33,5 @@
   <string name="download_resume">Sambung</string>
   <string name="download_delete">Padam</string>
   <string name="downloads_resumed">Muat turun disambung</string>
-  <string name="extensions_tab_plugins">Pemalam</string>
-  <string name="extensions_tab_stremio_addons">Alat tambah Stremio</string>
-  <string name="plugins_add">Tambah pemalam</string>
-  <string name="plugins_refresh">Semak pemalam dipasang</string>
-  <string name="plugins_installed_count">Pemalam · %1$d dipasang</string>
-  <string name="plugins_configure">Konfigurasi</string>
-
-    <string name="extensions_title">Sambungan</string>
-    <string name="plugins_section_description">Tambah ciri pada Sokatito dengan aplikasi pendamping Android.</string>
-    <string name="plugins_install_url">Pasang pemalam daripada URL</string>
-    <string name="plugins_install_file">Pasang APK pemalam</string>
-    <string name="plugins_install_hint">Gunakan fail APK atau pautan muat turun APK terus. Untuk URL manifes alat tambah Stremio, gunakan tab Alat tambah Stremio.</string>
-    <string name="plugins_empty_title">Tiada pemalam dipasang</string>
-    <string name="plugins_empty_description">Pasang aplikasi pendamping Sokatito yang serasi, atau semak semula untuk pemalam yang anda pasang di luar Sokatito.</string>
-    <string name="plugins_provider_sources_count">%1$d sumber penyedia tersedia</string>
-    <string name="plugins_details">Butiran</string>
-    <string name="plugins_hide_details">Sembunyikan butiran</string>
-    <string name="plugins_back_to_plugins">Kembali ke Pemalam</string>
-    <string name="plugins_refresh_configuration">Muat semula</string>
-    <string name="plugins_save_configuration">Simpan</string>
 <string name="welcome_dont_ask_again">Jangan tanya saya lagi</string>
 </resources>

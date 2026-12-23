@@ -14,7 +14,6 @@ import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material.icons.filled.SportsSoccer
 import androidx.compose.material.icons.filled.Download
-import androidx.compose.material.icons.filled.Extension
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.staticCompositionLocalOf
@@ -64,7 +63,7 @@ fun AppScreenScaffold(
     val closeAppLabel = stringResource(R.string.nav_close_app)
 
     CoreAppScreenScaffold(
-        currentDestinationId = selectedNavigationDestinationId(currentRoute, navigationDestinations),
+        currentDestinationId = selectedNavigationDestinationId(currentRoute),
         destinations = navigationDestinations,
         onDestinationSelected = onNavigate,
         title = title,
@@ -92,17 +91,7 @@ fun AppScreenScaffold(
     )
 }
 
-internal fun selectedNavigationDestinationId(
-    currentRoute: String,
-    destinations: List<UiDestination>
-): String = if (
-    currentRoute.substringBefore('?') == Routes.ADDONS &&
-    destinations.any { destination -> destination.id == Routes.PLUGINS }
-) {
-    Routes.PLUGINS
-} else {
-    currentRoute
-}
+internal fun selectedNavigationDestinationId(currentRoute: String): String = currentRoute
 
 internal data class AppDestinationItem(
     val route: String,
@@ -157,6 +146,5 @@ private fun AppTopLevelDestination.toDestinationItem(): AppDestinationItem = whe
     AppTopLevelDestination.DOWNLOADS -> AppDestinationItem(Routes.DOWNLOADS, R.string.nav_downloads, Icons.Default.Download)
     AppTopLevelDestination.GUIDE -> AppDestinationItem(Routes.EPG, R.string.nav_epg, Icons.Default.Info)
     AppTopLevelDestination.SEARCH -> AppDestinationItem(Routes.SEARCH, R.string.search_title, Icons.Default.Search)
-    AppTopLevelDestination.EXTENSIONS -> AppDestinationItem(Routes.PLUGINS, R.string.nav_extensions, Icons.Default.Extension)
     AppTopLevelDestination.SETTINGS -> AppDestinationItem(Routes.SETTINGS, R.string.nav_settings, Icons.Default.Settings)
 }

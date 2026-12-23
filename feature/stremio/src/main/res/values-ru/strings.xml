@@ -11,8 +11,6 @@
     <string name="stremio_media_series">Сериалы</string>
     <string name="stremio_continue_watching">Продолжить просмотр</string>
     <string name="stremio_cancel">Отмена</string>
-  <string name="extensions_tab_plugins">Плагины</string>
-  <string name="extensions_tab_stremio_addons">Дополнения Stremio</string>
   <string name="stremio_add">Добавить дополнение Stremio</string>
   <string name="stremio_installed_count">Дополнения Stremio · установлено: %1$d</string>
     <string name="stremio_item_find_streams">Найти источники воспроизведения</string>

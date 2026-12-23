@@ -11,8 +11,6 @@
     <string name="stremio_media_series">सीरीज़</string>
     <string name="stremio_continue_watching">देखना जारी रखें</string>
     <string name="stremio_cancel">रद्द करें</string>
-  <string name="extensions_tab_plugins">प्लगइन</string>
-  <string name="extensions_tab_stremio_addons">Stremio ऐड-ऑन</string>
   <string name="stremio_add">Stremio ऐड-ऑन जोड़ें</string>
   <string name="stremio_installed_count">Stremio ऐड-ऑन · %1$d इंस्टॉल किए गए</string>
     <string name="stremio_item_find_streams">प्लेबैक स्रोत खोजें</string>

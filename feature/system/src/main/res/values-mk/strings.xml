@@ -33,24 +33,5 @@
   <string name="download_resume">Продолжи</string>
   <string name="download_delete">Избриши</string>
   <string name="downloads_resumed">Преземањето е продолжено</string>
-  <string name="extensions_tab_plugins">Приклучоци</string>
-  <string name="extensions_tab_stremio_addons">Додатоци за Stremio</string>
-  <string name="plugins_add">Додај приклучок</string>
-  <string name="plugins_refresh">Провери ги инсталираните приклучоци</string>
-  <string name="plugins_installed_count">Приклучоци · %1$d инсталирани</string>
-  <string name="plugins_configure">Конфигурирај</string>
-    <string name="extensions_title">Проширувања</string>
-    <string name="plugins_section_description">Додај функции во Sokatito со придружни Android апликации.</string>
-    <string name="plugins_install_url">Инсталирај приклучок од URL</string>
-    <string name="plugins_install_file">Инсталирај APK на приклучок</string>
-    <string name="plugins_install_hint">Користи APK датотека или директна врска за преземање на APK. За URL-а на манифести на додатоци за Stremio, користи го јазичето Додатоци за Stremio.</string>
-    <string name="plugins_empty_title">Нема инсталирани приклучоци</string>
-    <string name="plugins_empty_description">Инсталирај компатибилна придружна апликација за Sokatito или провери повторно за приклучок инсталиран надвор од Sokatito.</string>
-    <string name="plugins_provider_sources_count">Достапни %1$d извори од провајдери</string>
-    <string name="plugins_details">Детали</string>
-    <string name="plugins_hide_details">Скриј детали</string>
-    <string name="plugins_back_to_plugins">Назад кон приклучоци</string>
-    <string name="plugins_refresh_configuration">Освежи</string>
-    <string name="plugins_save_configuration">Зачувај</string>
 <string name="welcome_dont_ask_again">Не ме прашувај повторно</string>
 </resources>

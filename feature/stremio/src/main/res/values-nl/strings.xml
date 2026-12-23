@@ -11,8 +11,6 @@
     <string name="stremio_media_series">Serie</string>
     <string name="stremio_continue_watching">Ga door met kijken</string>
     <string name="stremio_cancel">Annuleer</string>
-  <string name="extensions_tab_plugins">Plugins</string>
-  <string name="extensions_tab_stremio_addons">Stremio-add-ons</string>
   <string name="stremio_add">Stremio-add-on toevoegen</string>
   <string name="stremio_installed_count">Stremio-add-ons · %1$d geïnstalleerd</string>
     <string name="stremio_item_find_streams">Afspeelbronnen zoeken</string>

@@ -33,24 +33,5 @@
   <string name="download_resume">फिर शुरू करें</string>
   <string name="download_delete">हटाएँ</string>
   <string name="downloads_resumed">डाउनलोड फिर शुरू हुआ</string>
-  <string name="extensions_tab_plugins">प्लगइन</string>
-  <string name="extensions_tab_stremio_addons">Stremio ऐड-ऑन</string>
-  <string name="plugins_add">प्लगइन जोड़ें</string>
-  <string name="plugins_refresh">इंस्टॉल किए गए प्लगइन जाँचें</string>
-  <string name="plugins_installed_count">प्लगइन · %1$d इंस्टॉल किए गए</string>
-  <string name="plugins_configure">कॉन्फ़िगर करें</string>
-    <string name="extensions_title">एक्सटेंशन</string>
-    <string name="plugins_section_description">कंपैनियन Android ऐप्स के साथ Sokatito में सुविधाएँ जोड़ें।</string>
-    <string name="plugins_install_url">URL से प्लगइन इंस्टॉल करें</string>
-    <string name="plugins_install_file">प्लगइन APK इंस्टॉल करें</string>
-    <string name="plugins_install_hint">APK फ़ाइल या सीधा APK डाउनलोड लिंक इस्तेमाल करें। Stremio ऐड-ऑन मैनिफ़ेस्ट URL के लिए Stremio ऐड-ऑन टैब का उपयोग करें।</string>
-    <string name="plugins_empty_title">कोई प्लगइन इंस्टॉल नहीं है</string>
-    <string name="plugins_empty_description">संगत Sokatito कंपैनियन ऐप इंस्टॉल करें, या Sokatito के बाहर इंस्टॉल किए गए प्लगइन के लिए फिर से जाँचें।</string>
-    <string name="plugins_provider_sources_count">%1$d प्रोवाइडर स्रोत उपलब्ध</string>
-    <string name="plugins_details">विवरण</string>
-    <string name="plugins_hide_details">विवरण छिपाएँ</string>
-    <string name="plugins_back_to_plugins">प्लगइन पर वापस जाएँ</string>
-    <string name="plugins_refresh_configuration">रीफ़्रेश करें</string>
-    <string name="plugins_save_configuration">सहेजें</string>
 <string name="welcome_dont_ask_again">मुझसे दोबारा न पूछें</string>
 </resources>

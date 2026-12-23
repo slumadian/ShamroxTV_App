@@ -23,7 +23,7 @@ class SystemRouteGraphBehaviorTest {
     val composeRule = createComposeRule()
 
     @Test
-    fun systemGraphRegistersWelcomeDownloadsAndPlugins() {
+    fun systemGraphRegistersWelcomeAndDownloads() {
         lateinit var navController: TestNavHostController
 
         composeRule.setContent {
@@ -36,7 +36,6 @@ class SystemRouteGraphBehaviorTest {
                         actions = recordingActions(),
                         startupReady = true,
                         onStartupNavigationRequested = {},
-                        onTopLevelDestinationRequested = {},
                         scaffold = testScaffold,
                     )
                 }
@@ -49,13 +48,7 @@ class SystemRouteGraphBehaviorTest {
             check(navController.currentBackStackEntry?.destination?.route == SystemRoutePatterns.DOWNLOADS)
         }
         composeRule.waitForIdle()
-        composeRule.runOnIdle {
-            navController.navigate(SystemRoutePatterns.PLUGINS)
-            check(navController.currentBackStackEntry?.destination?.route == SystemRoutePatterns.PLUGINS)
-        }
-        composeRule.waitForIdle()
-
-        check(navController.currentBackStackEntry?.destination?.route == SystemRoutePatterns.PLUGINS)
+        check(navController.currentBackStackEntry?.destination?.route == SystemRoutePatterns.DOWNLOADS)
     }
 
     private val testScaffold: SystemScaffoldContent = { _, _, _, _, _, content ->

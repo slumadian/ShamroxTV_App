@@ -33,24 +33,5 @@
   <string name="download_resume">Folytatás</string>
   <string name="download_delete">Törlés</string>
   <string name="downloads_resumed">A letöltés folytatódott</string>
-  <string name="extensions_tab_plugins">Bővítmények</string>
-  <string name="extensions_tab_stremio_addons">Stremio-kiegészítők</string>
-  <string name="plugins_add">Bővítmény hozzáadása</string>
-  <string name="plugins_refresh">Telepített bővítmények ellenőrzése</string>
-  <string name="plugins_installed_count">Bővítmények · %1$d telepítve</string>
-  <string name="plugins_configure">Beállítás</string>
-    <string name="extensions_title">Kiterjesztések</string>
-    <string name="plugins_section_description">Adjon új funkciókat a Sokatitohoz társ Android-alkalmazásokkal.</string>
-    <string name="plugins_install_url">Bővítmény telepítése URL-ről</string>
-    <string name="plugins_install_file">Bővítmény telepítése APK-fájlból</string>
-    <string name="plugins_install_hint">Használjon APK-fájlt vagy közvetlen APK-letöltési hivatkozást. A Stremio-kompatibilis kiegészítők manifeszt URL-címeihez használja a Stremio-kiegészítők lapot.</string>
-    <string name="plugins_empty_title">Nincs telepített bővítmény</string>
-    <string name="plugins_empty_description">Telepítsen egy kompatibilis Sokatito-társalkalmazást, vagy ellenőrizze újra a Sokatitoon kívül telepített bővítményt.</string>
-    <string name="plugins_provider_sources_count">%1$d szolgáltatói forrás érhető el</string>
-    <string name="plugins_details">Részletek</string>
-    <string name="plugins_hide_details">Részletek elrejtése</string>
-    <string name="plugins_back_to_plugins">Vissza a bővítményekhez</string>
-    <string name="plugins_refresh_configuration">Frissítés</string>
-    <string name="plugins_save_configuration">Mentés</string>
 <string name="welcome_dont_ask_again">Ne kérdezz meg újra</string>
 </resources>

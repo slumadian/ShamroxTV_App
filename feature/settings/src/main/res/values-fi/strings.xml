@@ -506,7 +506,6 @@
     <string name="settings_startup_last_watched_live">Toista viimeksi katsottu live-kanava</string>
     <string name="nav_epg">Opas</string>
     <string name="nav_downloads">Lataukset</string>
-    <string name="nav_plugins">Liitännäiset</string>
     <string name="nav_settings">Asetukset</string>
     <string name="settings_overview_title">Ohjauskeskus</string>
     <string name="settings_overview_subtitle">Tarkista palveluntarjoajasi, suojaus- ja toistoasetukset yhdellä silmäyksellä.</string>
@@ -864,8 +863,6 @@
     <string name="settings_theme_vintage">Vintage</string>
     <string name="settings_hide_stremio_addons">Piilota Stremio-lisäosat</string>
     <string name="settings_hide_stremio_addons_subtitle">Piilota lisäosien selaus, asennus ja historia. Asennetut lisäosat säilytetään.</string>
-    <string name="nav_addons">Stremio-lisäosat</string>
-    <string name="nav_extensions">Laajennukset</string>
 
     <string name="settings_sports_event_source">Urheilutapahtumien lähde</string>
     <string name="settings_sports_event_source_automatic">Automaattinen</string>

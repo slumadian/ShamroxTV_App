@@ -579,16 +579,6 @@
             column="37"/>
     </issue>
 
-    <issue
-        id="Recycle"
-        message="This `InputStream` should be freed up after use with `#close()`"
-        errorLine1="            context.contentResolver.openInputStream(uri).use { input ->"
-        errorLine2="                                    ~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/java/com/streamvault/app/plugins/StreamVaultPluginManager.kt"
-            line="321"
-            column="37"/>
-    </issue>
 
     <issue
         id="Recycle"
@@ -3871,104 +3861,14 @@
             column="21"/>
     </issue>
 
-    <issue
-        id="UseKtx"
-        message="Use the KTX extension function `SharedPreferences.edit` instead?"
-        errorLine1="                    prefs.edit().putBoolean(enabledKey(plugin.owner), desiredEnabled).apply()"
-        errorLine2="                    ~~~~~~~~~~~~">
-        <location
-            file="src/main/java/com/streamvault/app/plugins/StreamVaultPluginManager.kt"
-            line="253"
-            column="21"/>
-    </issue>
 
-    <issue
-        id="UseKtx"
-        message="Use the KTX extension function `SharedPreferences.edit` instead?"
-        errorLine1="                            prefs.edit().putBoolean(enabledKey(plugin.owner), true).apply()"
-        errorLine2="                            ~~~~~~~~~~~~">
-        <location
-            file="src/main/java/com/streamvault/app/plugins/StreamVaultPluginManager.kt"
-            line="262"
-            column="29"/>
-    </issue>
 
-    <issue
-        id="UseKtx"
-        message="Use the KTX extension function `SharedPreferences.edit` instead?"
-        errorLine1="                        prefs.edit().putBoolean(enabledKey(plugin.owner), false).apply()"
-        errorLine2="                        ~~~~~~~~~~~~">
-        <location
-            file="src/main/java/com/streamvault/app/plugins/StreamVaultPluginManager.kt"
-            line="268"
-            column="25"/>
-    </issue>
 
-    <issue
-        id="UseKtx"
-        message="Use the KTX extension function `SharedPreferences.edit` instead?"
-        errorLine1="        prefs.edit().putBoolean(enabledKey(plugin.owner), enabled).apply()"
-        errorLine2="        ~~~~~~~~~~~~">
-        <location
-            file="src/main/java/com/streamvault/app/plugins/StreamVaultPluginManager.kt"
-            line="300"
-            column="9"/>
-    </issue>
 
-    <issue
-        id="UseKtx"
-        message="Use the KTX extension function `String.toUri` instead?"
-        errorLine1="                data = Uri.parse(&quot;package:${context.packageName}&quot;)"
-        errorLine2="                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/java/com/streamvault/app/plugins/StreamVaultPluginManager.kt"
-            line="968"
-            column="24"/>
-    </issue>
 
-    <issue
-        id="UseKtx"
-        message="Use the KTX extension function `SharedPreferences.edit` instead?"
-        errorLine1="        val editor = prefs.edit()"
-        errorLine2="                     ~~~~~~~~~~~~">
-        <location
-            file="src/main/java/com/streamvault/app/plugins/StreamVaultPluginManager.kt"
-            line="1057"
-            column="22"/>
-    </issue>
 
-    <issue
-        id="UseKtx"
-        message="Use the KTX extension function `SharedPreferences.edit` instead?"
-        errorLine1="        prefs.edit().putBoolean(pendingMutationKey(owner), enabled).commit()"
-        errorLine2="        ~~~~~~~~~~~~">
-        <location
-            file="src/main/java/com/streamvault/app/plugins/StreamVaultPluginManager.kt"
-            line="1075"
-            column="9"/>
-    </issue>
 
-    <issue
-        id="UseKtx"
-        message="Use the KTX extension function `SharedPreferences.edit` instead?"
-        errorLine1="        prefs.edit().remove(pendingMutationKey(owner)).apply()"
-        errorLine2="        ~~~~~~~~~~~~">
-        <location
-            file="src/main/java/com/streamvault/app/plugins/StreamVaultPluginManager.kt"
-            line="1083"
-            column="9"/>
-    </issue>
 
-    <issue
-        id="UseKtx"
-        message="Use the KTX extension function `SharedPreferences.edit` instead?"
-        errorLine1="        val editor = prefs.edit()"
-        errorLine2="                     ~~~~~~~~~~~~">
-        <location
-            file="src/main/java/com/streamvault/app/plugins/StreamVaultPluginManager.kt"
-            line="1089"
-            column="22"/>
-    </issue>
 
     <issue
         id="UseKtx"

@@ -502,7 +502,6 @@
     <string name="settings_startup_last_watched_live">마지막으로 시청한 라이브 채널 재생</string>
     <string name="nav_epg">가이드</string>
     <string name="nav_downloads">다운로드</string>
-    <string name="nav_plugins">플러그인</string>
     <string name="nav_settings">설정</string>
     <string name="settings_overview_title">제어 센터</string>
     <string name="settings_overview_subtitle">제공자, 보호, 재생 설정을 한눈에 확인하세요.</string>
@@ -860,8 +859,6 @@
     <string name="settings_theme_rose">로즈</string>
     <string name="settings_theme_amoled_black">AMOLED 블랙</string>
     <string name="settings_theme_vintage">빈티지</string>
-    <string name="nav_addons">Stremio 애드온</string>
-    <string name="nav_extensions">확장 기능</string>
 
     <string name="settings_sports_event_source">스포츠 이벤트 소스</string>
     <string name="settings_sports_event_source_automatic">자동</string>

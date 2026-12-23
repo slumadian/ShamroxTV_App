@@ -33,24 +33,5 @@
   <string name="download_resume">繼續</string>
   <string name="download_delete">刪除</string>
   <string name="downloads_resumed">下載已繼續</string>
-  <string name="extensions_tab_plugins">外掛程式</string>
-  <string name="extensions_tab_stremio_addons">Stremio 擴充套件</string>
-  <string name="plugins_add">新增外掛程式</string>
-  <string name="plugins_refresh">檢查已安裝的外掛程式</string>
-  <string name="plugins_installed_count">外掛程式 · 已安裝 %1$d 個</string>
-  <string name="plugins_configure">設定</string>
-    <string name="extensions_title">擴充功能</string>
-    <string name="plugins_section_description">透過相容的 Android 應用程式為 Sokatito 新增功能。</string>
-    <string name="plugins_install_url">從 URL 安裝外掛程式</string>
-    <string name="plugins_install_file">安裝外掛程式 APK</string>
-    <string name="plugins_install_hint">使用 APK 檔案或直接的 APK 下載連結。若為 Stremio 擴充套件的資訊清單 URL，請使用「Stremio 擴充套件」分頁。</string>
-    <string name="plugins_empty_title">尚未安裝外掛程式</string>
-    <string name="plugins_empty_description">安裝可搭配 Sokatito 使用的相容應用程式，或再次檢查您在 Sokatito 之外安裝的外掛程式。</string>
-    <string name="plugins_provider_sources_count">有 %1$d 個供應商來源可用</string>
-    <string name="plugins_details">詳細資料</string>
-    <string name="plugins_hide_details">隱藏詳細資料</string>
-    <string name="plugins_back_to_plugins">返回外掛程式</string>
-    <string name="plugins_refresh_configuration">重新整理</string>
-    <string name="plugins_save_configuration">儲存</string>
 <string name="welcome_dont_ask_again">不要再詢問</string>
 </resources>

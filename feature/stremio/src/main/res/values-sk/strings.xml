@@ -11,8 +11,6 @@
     <string name="stremio_media_series">Seriály</string>
     <string name="stremio_continue_watching">Pokračovať v sledovaní</string>
     <string name="stremio_cancel">Zrušiť</string>
-  <string name="extensions_tab_plugins">Pluginy</string>
-  <string name="extensions_tab_stremio_addons">Doplnky Stremio</string>
   <string name="stremio_add">Pridať doplnok Stremio</string>
   <string name="stremio_installed_count">Doplnky Stremio · nainštalovaných: %1$d</string>
     <string name="stremio_item_find_streams">Nájsť zdroje prehrávania</string>

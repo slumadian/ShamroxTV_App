@@ -13,7 +13,6 @@ enum class AppTopLevelDestination(
     DOWNLOADS("downloads", AppLandingDestination.DOWNLOADS),
     GUIDE("guide", AppLandingDestination.GUIDE),
     SEARCH("search"),
-    EXTENSIONS("extensions"),
     SETTINGS("settings", AppLandingDestination.SETTINGS, isRequired = true);
 
     companion object {
@@ -26,17 +25,11 @@ enum class AppTopLevelDestination(
             DOWNLOADS,
             GUIDE,
             SEARCH,
-            EXTENSIONS,
             SETTINGS
         )
 
         fun fromStorage(value: String?): AppTopLevelDestination? =
             entries.firstOrNull { it.storageValue.equals(value, ignoreCase = true) }
-                ?: when {
-                    value.equals("plugins", ignoreCase = true) -> EXTENSIONS
-                    value.equals("addons", ignoreCase = true) -> EXTENSIONS
-                    else -> null
-                }
 
         fun normalizeForStorage(destinations: List<AppTopLevelDestination>): List<AppTopLevelDestination> {
             val unique = linkedSetOf<AppTopLevelDestination>()
@@ -51,10 +44,7 @@ enum class AppTopLevelDestination(
             val normalized = normalizeForStorage(destinations)
             val available = normalized
                 .flatMap { destination ->
-                    when (destination) {
-                        EXTENSIONS -> listOf(AppLandingDestination.PLUGINS, AppLandingDestination.ADDONS)
-                        else -> listOfNotNull(destination.landingDestination)
-                    }
+                    listOfNotNull(destination.landingDestination)
                 }
                 .distinct()
                 .toMutableList()

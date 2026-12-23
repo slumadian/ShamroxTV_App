@@ -25,7 +25,6 @@ internal object AppRoutePatterns {
     const val EPG_DESTINATION = LiveRoutePatterns.EPG_DESTINATION
     const val SETTINGS = "settings"
     const val SETTINGS_DESTINATION = "settings?backupUri={backupUri}&openOpenSubtitlesSignIn={openOpenSubtitlesSignIn}"
-    const val PLUGINS = SystemRoutePatterns.PLUGINS
     const val ADDONS = StremioRoutePatterns.ADDONS
     const val PLAYER = PlaybackRoutePatterns.PLAYER
     const val SEARCH = CatalogRoutePatterns.SEARCH
@@ -66,7 +65,6 @@ internal object AppRouteCodec {
         }.takeIf { it.isNotEmpty() }
             ?.joinToString(prefix = "${AppRoutePatterns.SETTINGS}?")
             ?: AppRoutePatterns.SETTINGS
-        AppDestination.Plugins -> AppRoutePatterns.PLUGINS
         AppDestination.Addons -> AppRoutePatterns.ADDONS
         is AppDestination.Search -> destination.query?.takeIf(String::isNotBlank)?.let { query ->
             "${AppRoutePatterns.SEARCH}?query=${Uri.encode(query)}"
@@ -117,7 +115,6 @@ internal object AppRouteCodec {
                 backupUri = query["backupUri"]?.takeIf(String::isNotBlank),
                 openOpenSubtitlesSignIn = query["openOpenSubtitlesSignIn"]?.toBooleanStrictOrNull() ?: false,
             )
-            path == AppRoutePatterns.PLUGINS -> AppDestination.Plugins
             path == AppRoutePatterns.ADDONS -> AppDestination.Addons
             path == AppRoutePatterns.PLAYER -> AppDestination.Player
             path == AppRoutePatterns.MULTI_VIEW -> AppDestination.MultiView
@@ -141,7 +138,6 @@ internal object AppRouteCodec {
     fun decodeLegacyExternalRoute(route: String): AppDestination? = decode(route)?.let { destination ->
         when (destination) {
             AppDestination.Home,
-            AppDestination.Plugins,
             is AppDestination.ProviderSetup,
             is AppDestination.MovieDetail,
             is AppDestination.SeriesDetail -> destination
@@ -208,7 +204,6 @@ internal object Routes {
     const val EPG_DESTINATION = AppRoutePatterns.EPG_DESTINATION
     const val SETTINGS = AppRoutePatterns.SETTINGS
     const val SETTINGS_DESTINATION = AppRoutePatterns.SETTINGS_DESTINATION
-    const val PLUGINS = AppRoutePatterns.PLUGINS
     const val ADDONS = AppRoutePatterns.ADDONS
     const val PLAYER = AppRoutePatterns.PLAYER
     const val SEARCH = AppRoutePatterns.SEARCH

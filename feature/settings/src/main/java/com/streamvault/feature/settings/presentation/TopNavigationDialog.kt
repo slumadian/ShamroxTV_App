@@ -244,6 +244,5 @@ private fun AppTopLevelDestination.labelResId(): Int = when (this) {
     AppTopLevelDestination.DOWNLOADS -> R.string.nav_downloads
     AppTopLevelDestination.GUIDE -> R.string.nav_epg
     AppTopLevelDestination.SEARCH -> R.string.search_title
-    AppTopLevelDestination.EXTENSIONS -> R.string.nav_extensions
     AppTopLevelDestination.SETTINGS -> R.string.nav_settings
 }

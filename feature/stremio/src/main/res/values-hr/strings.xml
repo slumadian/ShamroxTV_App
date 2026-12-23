@@ -11,8 +11,6 @@
     <string name="stremio_media_series">Serije</string>
     <string name="stremio_continue_watching">Nastavi gledati</string>
     <string name="stremio_cancel">Odustani</string>
-  <string name="extensions_tab_plugins">Priključci</string>
-  <string name="extensions_tab_stremio_addons">Stremio dodaci</string>
   <string name="stremio_add">Dodaj Stremio dodatak</string>
   <string name="stremio_installed_count">Stremio dodaci · %1$d instalirano</string>
     <string name="stremio_item_find_streams">Pronađi izvore reprodukcije</string>

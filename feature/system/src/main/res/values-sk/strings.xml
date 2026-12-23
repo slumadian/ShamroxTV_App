@@ -33,24 +33,5 @@
   <string name="download_resume">Pokračovať</string>
   <string name="download_delete">Odstrániť</string>
   <string name="downloads_resumed">Sťahovanie obnovené</string>
-  <string name="extensions_tab_plugins">Pluginy</string>
-  <string name="extensions_tab_stremio_addons">Doplnky Stremio</string>
-  <string name="plugins_add">Pridať plugin</string>
-  <string name="plugins_refresh">Skontrolovať nainštalované pluginy</string>
-  <string name="plugins_installed_count">Pluginy · nainštalovaných: %1$d</string>
-  <string name="plugins_configure">Nastaviť</string>
-    <string name="extensions_title">Rozšírenia</string>
-    <string name="plugins_section_description">Pridajte do Sokatito nové funkcie pomocou sprievodných aplikácií pre Android.</string>
-    <string name="plugins_install_url">Nainštalovať plugin z URL</string>
-    <string name="plugins_install_file">Nainštalovať plugin z APK</string>
-    <string name="plugins_install_hint">Použite súbor APK alebo priamy odkaz na stiahnutie APK. Pre adresy URL manifestov doplnkov Stremio použite kartu Doplnky Stremio.</string>
-    <string name="plugins_empty_title">Nie sú nainštalované žiadne pluginy</string>
-    <string name="plugins_empty_description">Nainštalujte kompatibilnú sprievodnú aplikáciu Sokatito alebo znova skontrolujte plugin, ktorý ste nainštalovali mimo aplikácie Sokatito.</string>
-    <string name="plugins_provider_sources_count">K dispozícii je %1$d zdrojov poskytovateľa</string>
-    <string name="plugins_details">Podrobnosti</string>
-    <string name="plugins_hide_details">Skryť podrobnosti</string>
-    <string name="plugins_back_to_plugins">Späť na pluginy</string>
-    <string name="plugins_refresh_configuration">Obnoviť</string>
-    <string name="plugins_save_configuration">Uložiť</string>
 <string name="welcome_dont_ask_again">Už sa ma nepýtaj</string>
 </resources>

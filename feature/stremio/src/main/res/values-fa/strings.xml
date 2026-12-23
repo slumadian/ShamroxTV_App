@@ -11,8 +11,6 @@
     <string name="stremio_media_series">سریال‌ها</string>
     <string name="stremio_continue_watching">ادامه تماشا</string>
     <string name="stremio_cancel">انصراف</string>
-  <string name="extensions_tab_plugins">افزونه‌ها</string>
-  <string name="extensions_tab_stremio_addons">افزونه‌های Stremio</string>
   <string name="stremio_add">افزودن افزونهٔ Stremio</string>
   <string name="stremio_installed_count">افزونه‌های Stremio · %1$d نصب‌شده</string>
     <string name="stremio_item_find_streams">یافتن منابع پخش</string>

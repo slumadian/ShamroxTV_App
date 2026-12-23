@@ -288,6 +288,5 @@
     <string name="download_play_local">Відтворити</string>
     <string name="torrent_playback_start_failed">Не вдалося почати відтворення торента. Спробуйте ще раз.</string>
     <string name="torrent_storage_check_failed">Не вдалося перевірити доступне сховище. Відтворення торрента не можна безпечно продовжити.</string>
-    <string name="nav_extensions">Розширення</string>
     <string name="nav_sports">Спорт</string>
 </resources>

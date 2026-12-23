@@ -342,6 +342,5 @@
     <string name="torrent_playback_start_failed">Main balik torrent tidak dapat dimulakan. Sila cuba lagi.</string>
     <string name="torrent_storage_check_failed">Storan yang tersedia tidak dapat diperiksa. Main balik torrent tidak dapat diteruskan dengan selamat.</string>
 
-    <string name="nav_extensions">Sambungan</string>
     <string name="nav_sports">Sukan</string>
 </resources>

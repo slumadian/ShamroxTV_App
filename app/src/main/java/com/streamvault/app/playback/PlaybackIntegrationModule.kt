@@ -15,13 +15,13 @@ abstract class PlaybackIntegrationModule {
     @Binds
     @Singleton
     abstract fun bindPlaybackStreamPreparer(
-        adapter: StreamVaultPluginPlaybackServiceAdapter
+        adapter: AppPlaybackServiceAdapter
     ): PlaybackStreamPreparer
 
     @Binds
     @Singleton
     abstract fun bindCastUrlRewriter(
-        adapter: StreamVaultPluginPlaybackServiceAdapter
+        adapter: AppPlaybackServiceAdapter
     ): CastUrlRewriter
 
     @Binds

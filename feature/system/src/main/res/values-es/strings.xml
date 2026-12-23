@@ -33,24 +33,5 @@
   <string name="download_resume">Reanudar</string>
   <string name="download_delete">Eliminar</string>
   <string name="downloads_resumed">Descarga reanudada</string>
-  <string name="extensions_tab_plugins">Plugins</string>
-  <string name="extensions_tab_stremio_addons">Complementos de Stremio</string>
-  <string name="plugins_add">Añadir plugin</string>
-  <string name="plugins_refresh">Comprobar plugins instalados</string>
-  <string name="plugins_installed_count">Plugins · %1$d instalados</string>
-  <string name="plugins_configure">Configurar</string>
-    <string name="extensions_title">Extensiones</string>
-    <string name="plugins_section_description">Añade funciones a Sokatito con aplicaciones Android complementarias.</string>
-    <string name="plugins_install_url">Instalar plugin desde URL</string>
-    <string name="plugins_install_file">Instalar APK del plugin</string>
-    <string name="plugins_install_hint">Usa un archivo APK o un enlace de descarga directa de APK. Para las URL de manifiesto de complementos compatibles con Stremio, usa la pestaña Complementos de Stremio.</string>
-    <string name="plugins_empty_title">No hay plugins instalados</string>
-    <string name="plugins_empty_description">Instala una app complementaria de Sokatito compatible o vuelve a buscar un plugin que hayas instalado fuera de Sokatito.</string>
-    <string name="plugins_provider_sources_count">%1$d fuentes de proveedor disponibles</string>
-    <string name="plugins_details">Detalles</string>
-    <string name="plugins_hide_details">Ocultar detalles</string>
-    <string name="plugins_back_to_plugins">Volver a Plugins</string>
-    <string name="plugins_refresh_configuration">Actualizar</string>
-    <string name="plugins_save_configuration">Guardar</string>
 <string name="welcome_dont_ask_again">No volver a preguntarme</string>
 </resources>

@@ -563,7 +563,6 @@
     <string name="settings_startup_last_watched_live">Репродуцирај го последниот гледан канал во живо</string>
     <string name="nav_epg">Водич</string>
     <string name="nav_downloads">Преземања</string>
-    <string name="nav_plugins">Приклучоци</string>
     <string name="nav_settings">Поставки</string>
     <string name="settings_overview_title">Контролен центар</string>
     <string name="settings_overview_subtitle">Прегледајте го вашиот провајдер, заштитата и поставките за репродукција на едно место.</string>
@@ -864,8 +863,6 @@
     <string name="settings_theme_rose">Ружа</string>
     <string name="settings_theme_amoled_black">AMOLED црна</string>
     <string name="settings_theme_vintage">Винтиџ</string>
-    <string name="nav_addons">Додатоци за Stremio</string>
-    <string name="nav_extensions">Проширувања</string>
 
     <string name="settings_sports_event_source">Извор на спортски настани</string>
     <string name="settings_sports_event_source_automatic">Автоматски</string>

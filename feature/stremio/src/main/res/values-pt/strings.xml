@@ -11,8 +11,6 @@
     <string name="stremio_media_series">Série</string>
     <string name="stremio_continue_watching">Continuar assistindo</string>
     <string name="stremio_cancel">Cancelar</string>
-  <string name="extensions_tab_plugins">Plugins</string>
-  <string name="extensions_tab_stremio_addons">Complementos do Stremio</string>
   <string name="stremio_add">Adicionar complemento do Stremio</string>
   <string name="stremio_installed_count">Complementos do Stremio · %1$d instalados</string>
     <string name="stremio_item_find_streams">Procurar fontes de reprodução</string>

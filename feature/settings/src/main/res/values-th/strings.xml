@@ -562,7 +562,6 @@
     <string name="settings_startup_last_watched_live">เล่นช่องสดที่ดูล่าสุด</string>
     <string name="nav_epg">ผังรายการ</string>
     <string name="nav_downloads">ดาวน์โหลด</string>
-    <string name="nav_plugins">ปลั๊กอิน</string>
     <string name="nav_settings">ตั้งค่า</string>
     <string name="settings_overview_title">ศูนย์ควบคุม</string>
     <string name="settings_overview_subtitle">ดูภาพรวมผู้ให้บริการ การป้องกัน และการตั้งค่าการเล่นของคุณในที่เดียว</string>
@@ -861,8 +860,6 @@
     <string name="settings_theme_rose">กุหลาบ</string>
     <string name="settings_theme_amoled_black">ดำ AMOLED</string>
     <string name="settings_theme_vintage">วินเทจ</string>
-    <string name="nav_addons">ส่วนเสริม Stremio</string>
-    <string name="nav_extensions">ส่วนขยาย</string>
 
     <string name="settings_sports_event_source">แหล่งข้อมูลการแข่งขันกีฬา</string>
     <string name="settings_sports_event_source_automatic">อัตโนมัติ</string>

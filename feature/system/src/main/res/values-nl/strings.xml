@@ -33,24 +33,5 @@
   <string name="download_resume">Hervatten</string>
   <string name="download_delete">Verwijderen</string>
   <string name="downloads_resumed">Download hervat</string>
-  <string name="extensions_tab_plugins">Plugins</string>
-  <string name="extensions_tab_stremio_addons">Stremio-add-ons</string>
-  <string name="plugins_add">Plugin toevoegen</string>
-  <string name="plugins_refresh">Geïnstalleerde plugins controleren</string>
-  <string name="plugins_installed_count">Plugins · %1$d geïnstalleerd</string>
-  <string name="plugins_configure">Configureren</string>
-    <string name="extensions_title">Extensies</string>
-    <string name="plugins_section_description">Voeg functies toe aan Sokatito met begeleidende Android-apps.</string>
-    <string name="plugins_install_url">Plugin installeren vanaf URL</string>
-    <string name="plugins_install_file">Plugin-APK installeren</string>
-    <string name="plugins_install_hint">Gebruik een APK-bestand of een directe APK-downloadlink. Gebruik voor manifest-URL\'s van Stremio-add-ons het tabblad Stremio-add-ons.</string>
-    <string name="plugins_empty_title">Geen plugins geïnstalleerd</string>
-    <string name="plugins_empty_description">Installeer een compatibele begeleidende Sokatito-app of controleer opnieuw op een plugin die u buiten Sokatito hebt geïnstalleerd.</string>
-    <string name="plugins_provider_sources_count">%1$d bronnen van aanbieders beschikbaar</string>
-    <string name="plugins_details">Details</string>
-    <string name="plugins_hide_details">Details verbergen</string>
-    <string name="plugins_back_to_plugins">Terug naar Plugins</string>
-    <string name="plugins_refresh_configuration">Vernieuwen</string>
-    <string name="plugins_save_configuration">Opslaan</string>
 <string name="welcome_dont_ask_again">Vraag het me niet opnieuw</string>
 </resources>

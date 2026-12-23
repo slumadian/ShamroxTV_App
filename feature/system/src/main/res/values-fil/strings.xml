@@ -33,24 +33,5 @@
   <string name="download_resume">Ituloy</string>
   <string name="download_delete">Burahin</string>
   <string name="downloads_resumed">Na-resume ang download</string>
-  <string name="extensions_tab_plugins">Mga plugin</string>
-  <string name="extensions_tab_stremio_addons">Mga add-on ng Stremio</string>
-  <string name="plugins_add">Magdagdag ng plugin</string>
-  <string name="plugins_refresh">Suriin ang mga naka-install na plugin</string>
-  <string name="plugins_installed_count">Mga plugin · %1$d ang naka-install</string>
-  <string name="plugins_configure">I-configure</string>
-    <string name="extensions_title">Mga extension</string>
-    <string name="plugins_section_description">Magdagdag ng feature sa Sokatito gamit ang mga kasamang Android app.</string>
-    <string name="plugins_install_url">I-install ang plugin mula sa URL</string>
-    <string name="plugins_install_file">I-install ang plugin APK</string>
-    <string name="plugins_install_hint">Gumamit ng APK file o direktang download link ng APK. Para sa manifest URL ng add-on na compatible sa Stremio, gamitin ang tab na Mga add-on ng Stremio.</string>
-    <string name="plugins_empty_title">Walang naka-install na plugin</string>
-    <string name="plugins_empty_description">Mag-install ng kasamang Sokatito app, o tingnan muli kung may plugin kang na-install sa labas ng Sokatito.</string>
-    <string name="plugins_provider_sources_count">%1$d pinagmumulan ng provider ang available</string>
-    <string name="plugins_details">Detalye</string>
-    <string name="plugins_hide_details">Itago ang detalye</string>
-    <string name="plugins_back_to_plugins">Bumalik sa Mga plugin</string>
-    <string name="plugins_refresh_configuration">I-refresh</string>
-    <string name="plugins_save_configuration">I-save</string>
 <string name="welcome_dont_ask_again">Huwag na akong tanungin muli</string>
 </resources>

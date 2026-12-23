@@ -11,8 +11,6 @@
     <string name="stremio_media_series">シリーズ</string>
     <string name="stremio_continue_watching">視聴を続ける</string>
     <string name="stremio_cancel">キャンセル</string>
-  <string name="extensions_tab_plugins">プラグイン</string>
-  <string name="extensions_tab_stremio_addons">Stremioアドオン</string>
   <string name="stremio_add">Stremioアドオンを追加</string>
   <string name="stremio_installed_count">Stremioアドオン · %1$d個インストール済み</string>
     <string name="stremio_item_find_streams">再生ソースを検索</string>

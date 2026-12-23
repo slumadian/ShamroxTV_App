@@ -549,7 +549,6 @@
     <string name="settings_startup_last_watched_live">播放上次观看的直播频道</string>
     <string name="nav_epg">节目指南</string>
     <string name="nav_downloads">下载</string>
-    <string name="nav_plugins">插件</string>
     <string name="nav_settings">设置</string>
     <string name="settings_overview_title">控制中心</string>
     <string name="settings_overview_subtitle">一目了然地查看您的提供商、保护和播放设置。</string>
@@ -860,8 +859,6 @@
     <string name="settings_theme_rose">玫瑰</string>
     <string name="settings_theme_amoled_black">AMOLED 黑</string>
     <string name="settings_theme_vintage">复古</string>
-    <string name="nav_addons">Stremio 扩展</string>
-    <string name="nav_extensions">扩展功能</string>
 
     <string name="settings_sports_event_source">体育赛事来源</string>
     <string name="settings_sports_event_source_automatic">自动</string>

@@ -11,8 +11,6 @@
     <string name="stremio_media_series">Siri</string>
     <string name="stremio_continue_watching">Sambung Tontonan</string>
     <string name="stremio_cancel">Batal</string>
-  <string name="extensions_tab_plugins">Pemalam</string>
-  <string name="extensions_tab_stremio_addons">Alat tambah Stremio</string>
   <string name="stremio_add">Tambah alat tambah Stremio</string>
   <string name="stremio_installed_count">Alat tambah Stremio · %1$d dipasang</string>
     <string name="stremio_item_find_streams">Cari sumber main balik</string>

@@ -563,7 +563,6 @@
     <string name="settings_startup_last_watched_live">अंतिम देखा गया लाइव चैनल चलाएँ</string>
     <string name="nav_epg">गाइड</string>
     <string name="nav_downloads">डाउनलोड</string>
-    <string name="nav_plugins">प्लगइन</string>
     <string name="nav_settings">सेटिंग्स</string>
     <string name="settings_overview_title">नियंत्रण केंद्र</string>
     <string name="settings_overview_subtitle">एक नज़र में अपने प्रोवाइडर, सुरक्षा और प्लेबैक सेटअप की समीक्षा करें।</string>
@@ -864,8 +863,6 @@
     <string name="settings_theme_rose">गुलाब</string>
     <string name="settings_theme_amoled_black">AMOLED काला</string>
     <string name="settings_theme_vintage">विंटेज</string>
-    <string name="nav_addons">Stremio ऐड-ऑन</string>
-    <string name="nav_extensions">एक्सटेंशन</string>
 
     <string name="settings_sports_event_source">खेल आयोजनों का स्रोत</string>
     <string name="settings_sports_event_source_automatic">स्वचालित</string>

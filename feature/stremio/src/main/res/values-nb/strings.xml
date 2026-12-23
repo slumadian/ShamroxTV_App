@@ -11,8 +11,6 @@
     <string name="stremio_media_series">Serie</string>
     <string name="stremio_continue_watching">Fortsett å se</string>
     <string name="stremio_cancel">Avbryt</string>
-  <string name="extensions_tab_plugins">Programtillegg</string>
-  <string name="extensions_tab_stremio_addons">Stremio-tillegg</string>
   <string name="stremio_add">Legg til Stremio-tillegg</string>
   <string name="stremio_installed_count">Stremio-tillegg · %1$d installert</string>
     <string name="stremio_item_find_streams">Finn avspillingskilder</string>

@@ -35,8 +35,6 @@
     <string name="stremio_tab_manage">Manage add-ons</string>
     <string name="stremio_continue_watching">Continue watching</string>
     <string name="stremio_history_origin_unavailable">This item came from an add-on that is not currently enabled. Enable or reinstall that add-on to continue.</string>
-    <string name="extensions_tab_plugins">Plugins</string>
-    <string name="extensions_tab_stremio_addons">Stremio-compatible Add-ons</string>
     <string name="stremio_browse_empty">Enable a catalog or install a compatible add-on to browse Stremio titles.</string>
     <string name="stremio_browse_no_installed_addons">No Stremio add-ons are installed yet.</string>
     <string name="stremio_browse_no_enabled_addons">All Stremio add-ons are disabled. Enable one to browse its catalogs.</string>

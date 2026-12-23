@@ -563,7 +563,6 @@
     <string name="settings_startup_last_watched_live">I-play ang huling napanood na live channel</string>
     <string name="nav_epg">Guide</string>
     <string name="nav_downloads">Mga Download</string>
-    <string name="nav_plugins">Mga Plugin</string>
     <string name="nav_settings">Mga Setting</string>
     <string name="settings_overview_title">Control Center</string>
     <string name="settings_overview_subtitle">Suriin ang provider, proteksyon, at playback setup nang isang tingin.</string>
@@ -864,8 +863,6 @@
     <string name="settings_theme_rose">Rosas</string>
     <string name="settings_theme_amoled_black">Itim na AMOLED</string>
     <string name="settings_theme_vintage">Vintage</string>
-    <string name="nav_addons">Mga add-on ng Stremio</string>
-    <string name="nav_extensions">Mga extension</string>
 
     <string name="settings_sports_event_source">Pinagmumulan ng mga kaganapang pampalakasan</string>
     <string name="settings_sports_event_source_automatic">Awtomatiko</string>

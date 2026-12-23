@@ -507,7 +507,6 @@
     <string name="settings_startup_last_watched_live">נגן את הערוץ החי האחרון שנצפה</string>
     <string name="nav_epg">מדריך</string>
     <string name="nav_downloads">הורדות</string>
-    <string name="nav_plugins">תוספים</string>
     <string name="nav_settings">הגדרות</string>
     <string name="settings_overview_title">מרכז בקרה</string>
     <string name="settings_overview_subtitle">בדוק את הספק, ההגנה וההשמעה שלך במבט חטוף.</string>
@@ -867,8 +866,6 @@
     <string name="settings_theme_rose">ורוד</string>
     <string name="settings_theme_amoled_black">שחור AMOLED</string>
     <string name="settings_theme_vintage">וינטג׳</string>
-    <string name="nav_addons">תוספי Stremio</string>
-    <string name="nav_extensions">הרחבות</string>
 
     <string name="settings_sports_event_source">מקור אירועי ספורט</string>
     <string name="settings_sports_event_source_automatic">אוטומטי</string>

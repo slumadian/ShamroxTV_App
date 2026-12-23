@@ -502,7 +502,6 @@
     <string name="settings_startup_last_watched_live">Zuletzt gesehenen Live-Kanal abspielen</string>
     <string name="nav_epg">Leitfaden</string>
     <string name="nav_downloads">Downloads</string>
-    <string name="nav_plugins">Plugins</string>
     <string name="nav_settings">Einstellungen</string>
     <string name="settings_overview_title">Kontrollzentrum</string>
     <string name="settings_overview_subtitle">Überprüfen Sie Anbieter, Schutz und Wiedergabe auf einen Blick.</string>
@@ -860,8 +859,6 @@
     <string name="settings_theme_rose">Rosé</string>
     <string name="settings_theme_amoled_black">AMOLED-Schwarz</string>
     <string name="settings_theme_vintage">Vintage</string>
-    <string name="nav_addons">Stremio-Add-ons</string>
-    <string name="nav_extensions">Erweiterungen</string>
 
     <string name="settings_sports_event_source">Quelle für Sportereignisse</string>
     <string name="settings_sports_event_source_automatic">Automatisch</string>

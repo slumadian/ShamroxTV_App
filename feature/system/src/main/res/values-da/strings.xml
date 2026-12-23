@@ -33,24 +33,5 @@
   <string name="download_resume">Genoptag</string>
   <string name="download_delete">Slet</string>
   <string name="downloads_resumed">Download genoptaget</string>
-  <string name="extensions_tab_plugins">Plugins</string>
-  <string name="extensions_tab_stremio_addons">Stremio-tilføjelser</string>
-  <string name="plugins_add">Tilføj plugin</string>
-  <string name="plugins_refresh">Tjek installerede plugins</string>
-  <string name="plugins_installed_count">Plugins · %1$d installeret</string>
-  <string name="plugins_configure">Konfigurer</string>
-    <string name="extensions_title">Udvidelser</string>
-    <string name="plugins_section_description">Føj funktioner til Sokatito med ledsagende Android-apps.</string>
-    <string name="plugins_install_url">Installér plugin fra URL</string>
-    <string name="plugins_install_file">Installér plugin-APK</string>
-    <string name="plugins_install_hint">Brug en APK-fil eller et direkte downloadlink til APK. Brug fanen Stremio-tilføjelser til manifest-URL\'er for Stremio-kompatible tilføjelser.</string>
-    <string name="plugins_empty_title">Ingen plugins installeret</string>
-    <string name="plugins_empty_description">Installér en kompatibel ledsagende Sokatito-app, eller tjek igen for et plugin, du har installeret uden for Sokatito.</string>
-    <string name="plugins_provider_sources_count">%1$d tilgængelige udbyderkilder</string>
-    <string name="plugins_details">Oplysninger</string>
-    <string name="plugins_hide_details">Skjul detaljer</string>
-    <string name="plugins_back_to_plugins">Tilbage til plugins</string>
-    <string name="plugins_refresh_configuration">Opdater</string>
-    <string name="plugins_save_configuration">Gem</string>
 <string name="welcome_dont_ask_again">Spørg mig ikke igen</string>
 </resources>

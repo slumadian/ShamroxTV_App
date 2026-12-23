@@ -71,7 +71,6 @@ import androidx.tv.material3.ClickableSurfaceDefaults
 import androidx.tv.material3.Border
 import androidx.compose.foundation.BorderStroke
 import com.streamvault.core.ui.interaction.TvClickableSurface
-import com.streamvault.core.ui.components.shell.ExtensionsSectionTabs
 import com.streamvault.domain.model.stremio.StremioMetaPreview
 import com.streamvault.domain.model.stremio.StremioPlaybackHistory
 import com.streamvault.domain.model.stremio.StremioResourceKind
@@ -89,7 +88,6 @@ private data class AddonFocusRestore(
 @Composable
 fun AddonsScreen(
     scaffold: StremioScaffoldContent,
-    onNavigateToPlugins: () -> Unit = {},
     onOpenBrowse: () -> Unit = {},
     viewModel: AddonsViewModel = hiltViewModel()
 ) {
@@ -148,14 +146,6 @@ fun AddonsScreen(
         true
     ) {
         Column(modifier = Modifier.fillMaxSize(), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            ExtensionsSectionTabs(
-                selectedIndex = 1,
-                pluginsLabel = stringResource(R.string.extensions_tab_plugins),
-                stremioAddonsLabel = stringResource(R.string.extensions_tab_stremio_addons),
-                onTabSelected = { selectedIndex ->
-                    if (selectedIndex == 0) onNavigateToPlugins()
-                }
-            )
             state.errorMessage?.let { message ->
                 MessageBanner(message = message, onClick = viewModel::consumeError)
             }

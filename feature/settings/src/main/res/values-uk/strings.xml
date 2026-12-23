@@ -508,7 +508,6 @@
     <string name="settings_startup_last_watched_live">Відтворювати останній переглянутий прямий канал</string>
     <string name="nav_epg">Гід</string>
     <string name="nav_downloads">Завантаження</string>
-    <string name="nav_plugins">Плагіни</string>
     <string name="nav_settings">Налаштування</string>
     <string name="settings_overview_title">Центр керування</string>
     <string name="settings_overview_subtitle">Перегляньте провайдера, захист і налаштування відтворення з першого погляду.</string>
@@ -870,8 +869,6 @@
     <string name="settings_theme_rose">Рожева</string>
     <string name="settings_theme_amoled_black">AMOLED чорна</string>
     <string name="settings_theme_vintage">Вінтажна</string>
-    <string name="nav_addons">Доповнення Stremio</string>
-    <string name="nav_extensions">Розширення</string>
 
     <string name="settings_sports_event_source">Джерело спортивних подій</string>
     <string name="settings_sports_event_source_automatic">Автоматично</string>

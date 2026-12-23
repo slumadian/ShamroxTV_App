@@ -9,7 +9,6 @@ class SystemGraphTest {
         assertThat(systemGraphRoutes()).containsExactly(
             "welcome",
             "downloads",
-            "plugins",
         ).inOrder()
     }
 }

@@ -11,8 +11,6 @@
     <string name="stremio_media_series">סדרה</string>
     <string name="stremio_continue_watching">המשך לצפות</string>
     <string name="stremio_cancel">בטל</string>
-  <string name="extensions_tab_plugins">תוספים</string>
-  <string name="extensions_tab_stremio_addons">תוספי Stremio</string>
   <string name="stremio_add">הוספת תוסף תואם Stremio</string>
   <string name="stremio_installed_count">תוספי Stremio · %1$d מותקנים</string>
     <string name="stremio_item_find_streams">חיפוש מקורות ניגון</string>

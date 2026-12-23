@@ -288,6 +288,5 @@
     <string name="nav_vod">VOD</string>
     <string name="torrent_playback_start_failed">Redarea torrentului nu a putut fi pornită. Încearcă din nou.</string>
     <string name="torrent_storage_check_failed">Spațiul disponibil nu a putut fi verificat. Redarea torrentului nu poate continua în siguranță.</string>
-    <string name="nav_extensions">Extensii</string>
     <string name="nav_sports">Sport</string>
 </resources>

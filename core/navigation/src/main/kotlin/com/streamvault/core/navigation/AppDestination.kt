@@ -21,7 +21,6 @@ sealed interface AppDestination : Serializable {
         val backupUri: String? = null,
         val openOpenSubtitlesSignIn: Boolean = false,
     ) : AppDestination
-    data object Plugins : AppDestination
     data object Addons : AppDestination
     data class Search(val query: String? = null) : AppDestination
     data class ProviderSetup(

@@ -12,48 +12,27 @@ import org.junit.Test
 class AppPlaybackServiceAdaptersTest {
 
     @Test
-    fun `preparer forwards stream info and returns plugin success unchanged`() = runTest {
+    fun `preparer returns stream info unchanged`() = runTest {
         val streamInfo = StreamInfo(url = "https://example.test/input.m3u8")
-        val prepared = StreamInfo(url = "https://example.test/prepared.m3u8")
-        val operations = FakeStreamVaultPluginPlaybackOperations(Result.Success(prepared), "unused")
-        val adapter = StreamVaultPluginPlaybackServiceAdapter(operations)
+        val adapter = AppPlaybackServiceAdapter()
 
         val result = adapter.prepare(streamInfo)
 
-        assertThat(operations.preparedStreamInfos).containsExactly(streamInfo)
-        assertThat(result).isEqualTo(Result.Success(prepared))
+        assertThat(result).isEqualTo(Result.Success(streamInfo))
     }
 
     @Test
-    fun `preparer returns plugin error unchanged`() = runTest {
-        val streamInfo = StreamInfo(url = "https://example.test/input.m3u8")
-        val error = Result.Error("Plugin rejected playback")
-        val operations = FakeStreamVaultPluginPlaybackOperations(error, "unused")
-        val adapter = StreamVaultPluginPlaybackServiceAdapter(operations)
-
-        val result = adapter.prepare(streamInfo)
-
-        assertThat(operations.preparedStreamInfos).containsExactly(streamInfo)
-        assertThat(result).isSameInstanceAs(error)
-    }
-
-    @Test
-    fun `rewriter forwards cast request and returns plugin URL unchanged`() = runTest {
+    fun `rewriter does not rewrite cast URLs`() = runTest {
         val request = CastMediaRequest(
             url = "https://example.test/input.m3u8",
             title = "Input",
             headers = mapOf("Authorization" to "Bearer token")
         )
-        val operations = FakeStreamVaultPluginPlaybackOperations(
-            Result.Success(StreamInfo(url = "https://example.test/unused.m3u8")),
-            "https://example.test/rewritten.m3u8"
-        )
-        val adapter = StreamVaultPluginPlaybackServiceAdapter(operations)
+        val adapter = AppPlaybackServiceAdapter()
 
         val result = adapter.rewrite(request)
 
-        assertThat(operations.castRequests).containsExactly(request)
-        assertThat(result).isEqualTo("https://example.test/rewritten.m3u8")
+        assertThat(result).isNull()
     }
 
     @Test
@@ -76,24 +55,6 @@ class AppPlaybackServiceAdaptersTest {
         assertThat(watchNext.progressUpdates).containsExactly(history)
         assertThat(watchNext.refreshCalls).isEqualTo(1)
         assertThat(launcher.refreshCalls).isEqualTo(1)
-    }
-
-    private class FakeStreamVaultPluginPlaybackOperations(
-        private val prepareResult: Result<StreamInfo>,
-        private val rewriteResult: String?
-    ) : StreamVaultPluginPlaybackOperations {
-        val preparedStreamInfos = mutableListOf<StreamInfo>()
-        val castRequests = mutableListOf<CastMediaRequest>()
-
-        override suspend fun preparePlaybackStreamInfo(streamInfo: StreamInfo): Result<StreamInfo> {
-            preparedStreamInfos += streamInfo
-            return prepareResult
-        }
-
-        override suspend fun rewriteCastUrl(request: CastMediaRequest): String? {
-            castRequests += request
-            return rewriteResult
-        }
     }
 
     private class FakeWatchNextOperations : WatchNextOperations {

@@ -507,7 +507,6 @@
     <string name="settings_startup_last_watched_live">Redați ultimul canal live vizionat</string>
     <string name="nav_epg">Ghid</string>
     <string name="nav_downloads">Descărcări</string>
-    <string name="nav_plugins">Module</string>
     <string name="nav_settings">Setări</string>
     <string name="settings_overview_title">Centru de control</string>
     <string name="settings_overview_subtitle">Examinați-vă furnizorul, protecția și configurația de redare dintr-o privire.</string>
@@ -867,8 +866,6 @@
     <string name="settings_theme_rose">Trandafir</string>
     <string name="settings_theme_amoled_black">Negru AMOLED</string>
     <string name="settings_theme_vintage">Vintage</string>
-    <string name="nav_addons">Extensii Stremio</string>
-    <string name="nav_extensions">Extensii</string>
 
     <string name="settings_sports_event_source">Sursa evenimentelor sportive</string>
     <string name="settings_sports_event_source_automatic">Automat</string>

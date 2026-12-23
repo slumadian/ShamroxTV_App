@@ -59,7 +59,6 @@ internal fun AppNavHost(
             actions = actions,
             startupReady = startupReady,
             onStartupNavigationRequested = onStartupNavigationRequested,
-            onTopLevelDestinationRequested = onTopLevelDestinationRequested,
             scaffold = appSystemScaffold(onTopLevelDestinationRequested),
         )
         registerProviderGraph(
@@ -88,7 +87,6 @@ internal fun AppNavHost(
         registerStremioGraph(
             navController = navController,
             actions = actions,
-            onTopLevelDestinationRequested = onTopLevelDestinationRequested,
             scaffold = appStremioScaffold(onTopLevelDestinationRequested)
         )
         registerCatalogGraph(

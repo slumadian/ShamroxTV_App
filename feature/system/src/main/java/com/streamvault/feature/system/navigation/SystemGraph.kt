@@ -8,14 +8,12 @@ import com.streamvault.core.navigation.NavigationActions
 import com.streamvault.core.navigation.NavigationOptions
 import com.streamvault.feature.system.api.SystemScaffoldContent
 import com.streamvault.feature.system.presentation.downloads.DownloadsScreen
-import com.streamvault.feature.system.presentation.plugins.PluginsScreen
 import com.streamvault.feature.system.presentation.welcome.WelcomeScreen
 
 fun NavGraphBuilder.registerSystemGraph(
     actions: NavigationActions,
     startupReady: Boolean,
     onStartupNavigationRequested: (AppDestination) -> Unit,
-    onTopLevelDestinationRequested: (AppDestination) -> Unit,
     scaffold: SystemScaffoldContent,
 ) {
     composable(SystemRoutePatterns.WELCOME) {
@@ -34,11 +32,5 @@ fun NavGraphBuilder.registerSystemGraph(
     }
     composable(SystemRoutePatterns.DOWNLOADS) {
         DownloadsScreen(scaffold = scaffold)
-    }
-    composable(SystemRoutePatterns.PLUGINS) {
-        PluginsScreen(
-            scaffold = scaffold,
-            onNavigateToStremioAddons = { onTopLevelDestinationRequested(AppDestination.Addons) }
-        )
     }
 }

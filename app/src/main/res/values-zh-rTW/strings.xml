@@ -310,6 +310,5 @@
     <string name="nav_vod">VOD</string>
     <string name="torrent_playback_start_failed">無法開始播放種子。請再試一次。</string>
     <string name="torrent_storage_check_failed">無法檢查可用儲存空間，因此無法安全地繼續播放 Torrent。</string>
-    <string name="nav_extensions">擴充功能</string>
     <string name="nav_sports">體育</string>
 </resources>

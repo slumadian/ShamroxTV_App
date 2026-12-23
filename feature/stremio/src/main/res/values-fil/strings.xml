@@ -11,8 +11,6 @@
     <string name="stremio_media_series">Mga Serye</string>
     <string name="stremio_continue_watching">Ipagpatuloy ang Panonood</string>
     <string name="stremio_cancel">Kanselahin</string>
-  <string name="extensions_tab_plugins">Mga plugin</string>
-  <string name="extensions_tab_stremio_addons">Mga add-on ng Stremio</string>
   <string name="stremio_add">Magdagdag ng add-on ng Stremio</string>
   <string name="stremio_installed_count">Mga add-on ng Stremio · %1$d ang naka-install</string>
     <string name="stremio_item_find_streams">Maghanap ng mga mapagkukunan ng video</string>

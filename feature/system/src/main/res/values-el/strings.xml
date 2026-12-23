@@ -33,24 +33,5 @@
   <string name="download_resume">Συνέχιση</string>
   <string name="download_delete">Διαγραφή</string>
   <string name="downloads_resumed">Η λήψη συνεχίστηκε</string>
-  <string name="extensions_tab_plugins">Πρόσθετα</string>
-  <string name="extensions_tab_stremio_addons">Πρόσθετα Stremio</string>
-  <string name="plugins_add">Προσθήκη πρόσθετου</string>
-  <string name="plugins_refresh">Έλεγχος εγκατεστημένων πρόσθετων</string>
-  <string name="plugins_installed_count">Πρόσθετα · %1$d εγκατεστημένα</string>
-  <string name="plugins_configure">Ρύθμιση</string>
-    <string name="extensions_title">Επεκτάσεις</string>
-    <string name="plugins_section_description">Προσθέστε λειτουργίες στο Sokatito με συνοδευτικές εφαρμογές Android.</string>
-    <string name="plugins_install_url">Εγκατάσταση πρόσθετου από URL</string>
-    <string name="plugins_install_file">Εγκατάσταση APK πρόσθετου</string>
-    <string name="plugins_install_hint">Χρησιμοποιήστε αρχείο APK ή απευθείας σύνδεσμο λήψης APK. Για διευθύνσεις URL manifest πρόσθετων Stremio, χρησιμοποιήστε την καρτέλα Πρόσθετα Stremio.</string>
-    <string name="plugins_empty_title">Δεν υπάρχουν εγκατεστημένα πρόσθετα</string>
-    <string name="plugins_empty_description">Εγκαταστήστε μια συμβατή συνοδευτική εφαρμογή Sokatito ή ελέγξτε ξανά για κάποιο πρόσθετο που εγκαταστήσατε εκτός του Sokatito.</string>
-    <string name="plugins_provider_sources_count">%1$d διαθέσιμες πηγές παρόχου</string>
-    <string name="plugins_details">Λεπτομέρειες</string>
-    <string name="plugins_hide_details">Απόκρυψη λεπτομερειών</string>
-    <string name="plugins_back_to_plugins">Πίσω στα Πρόσθετα</string>
-    <string name="plugins_refresh_configuration">Ανανέωση</string>
-    <string name="plugins_save_configuration">Αποθήκευση</string>
 <string name="welcome_dont_ask_again">Μη με ρωτήσεις ξανά</string>
 </resources>

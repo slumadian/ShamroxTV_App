@@ -33,24 +33,5 @@
   <string name="download_resume">Wznów</string>
   <string name="download_delete">Usuń</string>
   <string name="downloads_resumed">Pobieranie wznowione</string>
-  <string name="extensions_tab_plugins">Wtyczki</string>
-  <string name="extensions_tab_stremio_addons">Dodatki Stremio</string>
-  <string name="plugins_add">Dodaj wtyczkę</string>
-  <string name="plugins_refresh">Sprawdź zainstalowane wtyczki</string>
-  <string name="plugins_installed_count">Wtyczki · zainstalowano: %1$d</string>
-  <string name="plugins_configure">Konfiguruj</string>
-    <string name="extensions_title">Rozszerzenia</string>
-    <string name="plugins_section_description">Dodaj funkcje do Sokatito dzięki towarzyszącym aplikacjom na Androida.</string>
-    <string name="plugins_install_url">Zainstaluj wtyczkę z adresu URL</string>
-    <string name="plugins_install_file">Zainstaluj wtyczkę APK</string>
-    <string name="plugins_install_hint">Użyj pliku APK lub bezpośredniego linku do pobrania APK. W przypadku adresów URL manifestów dodatków Stremio użyj karty Dodatki Stremio.</string>
-    <string name="plugins_empty_title">Nie zainstalowano wtyczek</string>
-    <string name="plugins_empty_description">Zainstaluj zgodną aplikację towarzyszącą Sokatito lub ponownie sprawdź wtyczkę zainstalowaną poza Sokatito.</string>
-    <string name="plugins_provider_sources_count">Dostępne źródła dostawcy: %1$d</string>
-    <string name="plugins_details">Szczegóły</string>
-    <string name="plugins_hide_details">Ukryj szczegóły</string>
-    <string name="plugins_back_to_plugins">Powrót do wtyczek</string>
-    <string name="plugins_refresh_configuration">Odśwież</string>
-    <string name="plugins_save_configuration">Zapisz</string>
 <string name="welcome_dont_ask_again">Nie pytaj mnie ponownie</string>
 </resources>

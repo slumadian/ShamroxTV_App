@@ -1,6 +1,5 @@
 package com.streamvault.app.playback
 
-import com.streamvault.app.plugins.StreamVaultPluginManager
 import com.streamvault.app.tv.LauncherRecommendationsManager
 import com.streamvault.app.tv.WatchNextManager
 import com.streamvault.domain.model.PlaybackHistory
@@ -14,20 +13,10 @@ import javax.inject.Inject
 import javax.inject.Singleton
 
 @Singleton
-class StreamVaultPluginPlaybackServiceAdapter internal constructor(
-    private val operations: StreamVaultPluginPlaybackOperations
-) : PlaybackStreamPreparer, CastUrlRewriter {
-    @Inject
-    constructor(pluginManager: StreamVaultPluginManager) : this(
-        StreamVaultPluginPlaybackManager(pluginManager)
-    )
+class AppPlaybackServiceAdapter @Inject constructor() : PlaybackStreamPreparer, CastUrlRewriter {
+    override suspend fun prepare(streamInfo: StreamInfo): Result<StreamInfo> = Result.success(streamInfo)
 
-    override suspend fun prepare(streamInfo: StreamInfo): Result<StreamInfo> =
-        operations.preparePlaybackStreamInfo(streamInfo)
-
-    override fun stop(streamInfo: StreamInfo) = operations.stopPlayback(streamInfo)
-
-    override suspend fun rewrite(request: CastMediaRequest): String? = operations.rewriteCastUrl(request)
+    override suspend fun rewrite(request: CastMediaRequest): String? = null
 }
 
 @Singleton
@@ -57,14 +46,6 @@ class AppPlaybackSurfaceRefreshAdapter internal constructor(
     }
 }
 
-internal interface StreamVaultPluginPlaybackOperations {
-    suspend fun preparePlaybackStreamInfo(streamInfo: StreamInfo): Result<StreamInfo>
-
-    fun stopPlayback(streamInfo: StreamInfo) = Unit
-
-    suspend fun rewriteCastUrl(request: CastMediaRequest): String?
-}
-
 internal interface WatchNextOperations {
     suspend fun updateWatchNextProgress(history: PlaybackHistory)
 
@@ -73,19 +54,6 @@ internal interface WatchNextOperations {
 
 internal interface LauncherRecommendationsOperations {
     suspend fun refreshRecommendations()
-}
-
-private class StreamVaultPluginPlaybackManager(
-    private val pluginManager: StreamVaultPluginManager
-) : StreamVaultPluginPlaybackOperations {
-    override suspend fun preparePlaybackStreamInfo(streamInfo: StreamInfo): Result<StreamInfo> =
-        pluginManager.preparePlaybackStreamInfo(streamInfo)
-
-    override fun stopPlayback(streamInfo: StreamInfo) =
-        pluginManager.stopPreparedPlayback(streamInfo)
-
-    override suspend fun rewriteCastUrl(request: CastMediaRequest): String? =
-        pluginManager.rewriteCastUrl(request)
 }
 
 private class WatchNextManagerOperations(

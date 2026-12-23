@@ -288,6 +288,5 @@
     <string name="download_play_local">Afspelen</string>
     <string name="torrent_playback_start_failed">Torrent afspelen kon niet worden gestart. Probeer het opnieuw.</string>
     <string name="torrent_storage_check_failed">De beschikbare opslagruimte kon niet worden gecontroleerd. De torrentweergave kan niet veilig doorgaan.</string>
-    <string name="nav_extensions">Extensies</string>
     <string name="nav_sports">Sport</string>
 </resources>

@@ -33,24 +33,5 @@
   <string name="download_resume">Продовжити</string>
   <string name="download_delete">Видалити</string>
   <string name="downloads_resumed">Завантаження поновлено</string>
-  <string name="extensions_tab_plugins">Плагіни</string>
-  <string name="extensions_tab_stremio_addons">Доповнення Stremio</string>
-  <string name="plugins_add">Додати плагін</string>
-  <string name="plugins_refresh">Перевірити встановлені плагіни</string>
-  <string name="plugins_installed_count">Плагіни · встановлено: %1$d</string>
-  <string name="plugins_configure">Налаштувати</string>
-    <string name="extensions_title">Розширення</string>
-    <string name="plugins_section_description">Розширюйте можливості Sokatito за допомогою супутніх Android-додатків.</string>
-    <string name="plugins_install_url">Встановити плагін з URL-адреси</string>
-    <string name="plugins_install_file">Встановити APK плагіна</string>
-    <string name="plugins_install_hint">Використовуйте APK-файл або пряме посилання на завантаження APK. Для URL-адрес маніфестів доповнень Stremio скористайтеся вкладкою «Доповнення Stremio».</string>
-    <string name="plugins_empty_title">Плагіни не встановлено</string>
-    <string name="plugins_empty_description">Встановіть сумісний супутній додаток Sokatito або перевірте ще раз плагін, установлений поза Sokatito.</string>
-    <string name="plugins_provider_sources_count">Доступно джерел провайдера: %1$d</string>
-    <string name="plugins_details">Подробиці</string>
-    <string name="plugins_hide_details">Приховати подробиці</string>
-    <string name="plugins_back_to_plugins">Назад до плагінів</string>
-    <string name="plugins_refresh_configuration">Оновити</string>
-    <string name="plugins_save_configuration">Зберегти</string>
 <string name="welcome_dont_ask_again">Не запитувати знову</string>
 </resources>

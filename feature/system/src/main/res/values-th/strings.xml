@@ -33,24 +33,5 @@
   <string name="download_resume">ดำเนินการต่อ</string>
   <string name="download_delete">ลบ</string>
   <string name="downloads_resumed">ดำเนินการดาวน์โหลดต่อแล้ว</string>
-  <string name="extensions_tab_plugins">ปลั๊กอิน</string>
-  <string name="extensions_tab_stremio_addons">ส่วนเสริม Stremio</string>
-  <string name="plugins_add">เพิ่มปลั๊กอิน</string>
-  <string name="plugins_refresh">ตรวจสอบปลั๊กอินที่ติดตั้ง</string>
-  <string name="plugins_installed_count">ปลั๊กอิน · ติดตั้งแล้ว %1$d รายการ</string>
-  <string name="plugins_configure">กำหนดค่า</string>
-    <string name="extensions_title">ส่วนขยาย</string>
-    <string name="plugins_section_description">เพิ่มคุณสมบัติให้ Sokatito ด้วยแอป Android เสริม</string>
-    <string name="plugins_install_url">ติดตั้งปลั๊กอินจาก URL</string>
-    <string name="plugins_install_file">ติดตั้งปลั๊กอินจาก APK</string>
-    <string name="plugins_install_hint">ใช้ไฟล์ APK หรือลิงก์ดาวน์โหลด APK โดยตรง สำหรับ URL ของ manifest ส่วนเสริม Stremio ให้ใช้แท็บส่วนเสริม Stremio</string>
-    <string name="plugins_empty_title">ยังไม่ได้ติดตั้งปลั๊กอิน</string>
-    <string name="plugins_empty_description">ติดตั้งแอปเสริมที่เข้ากันได้ของ Sokatito หรือตรวจสอบอีกครั้งสำหรับปลั๊กอินที่คุณติดตั้งไว้นอก Sokatito</string>
-    <string name="plugins_provider_sources_count">มีแหล่งผู้ให้บริการ %1$d แหล่งพร้อมใช้งาน</string>
-    <string name="plugins_details">รายละเอียด</string>
-    <string name="plugins_hide_details">ซ่อนรายละเอียด</string>
-    <string name="plugins_back_to_plugins">กลับไปที่ปลั๊กอิน</string>
-    <string name="plugins_refresh_configuration">รีเฟรช</string>
-    <string name="plugins_save_configuration">บันทึก</string>
 <string name="welcome_dont_ask_again">ไม่ต้องถามฉันอีก</string>
 </resources>

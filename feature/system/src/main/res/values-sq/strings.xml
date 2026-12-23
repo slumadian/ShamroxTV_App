@@ -33,24 +33,5 @@
   <string name="download_resume">Vazhdo</string>
   <string name="download_delete">Fshi</string>
   <string name="downloads_resumed">Shkarkimi vazhdoi</string>
-  <string name="extensions_tab_plugins">Shtojcat</string>
-  <string name="extensions_tab_stremio_addons">Shtesa Stremio</string>
-  <string name="plugins_add">Shto shtojcë</string>
-  <string name="plugins_refresh">Kontrollo shtojcat e instaluara</string>
-  <string name="plugins_installed_count">Shtojcat · %1$d të instaluara</string>
-  <string name="plugins_configure">Konfiguro</string>
-    <string name="extensions_title">Zgjerimet</string>
-    <string name="plugins_section_description">Shto funksione në Sokatito me aplikacione shoqëruese Android.</string>
-    <string name="plugins_install_url">Instalo shtojcë nga URL</string>
-    <string name="plugins_install_file">Instalo APK-në e shtojcës</string>
-    <string name="plugins_install_hint">Përdor një skedar APK ose një lidhje të drejtpërdrejtë shkarkimi të APK-së. Për URL-të e manifesteve të shtesave Stremio, përdor skedën Shtesa Stremio.</string>
-    <string name="plugins_empty_title">Nuk ka shtojca të instaluara</string>
-    <string name="plugins_empty_description">Instalo një aplikacion shoqërues të përputhshëm të Sokatito, ose kontrollo përsëri për një shtojcë që e instaloje jashtë Sokatito.</string>
-    <string name="plugins_provider_sources_count">%1$d burime ofruesi në dispozicion</string>
-    <string name="plugins_details">Detajet</string>
-    <string name="plugins_hide_details">Fshih detajet</string>
-    <string name="plugins_back_to_plugins">Kthehu te shtojcat</string>
-    <string name="plugins_refresh_configuration">Rifresko</string>
-    <string name="plugins_save_configuration">Ruaj</string>
 <string name="welcome_dont_ask_again">Mos më pyet përsëri</string>
 </resources>

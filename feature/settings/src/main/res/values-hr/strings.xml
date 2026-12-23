@@ -564,7 +564,6 @@
     <string name="settings_startup_last_watched_live">Reproduciraj posljednji gledani live kanal</string>
     <string name="nav_epg">Vodič</string>
     <string name="nav_downloads">Preuzimanja</string>
-    <string name="nav_plugins">Dodaci</string>
     <string name="nav_settings">Postavke</string>
     <string name="settings_overview_title">Kontrolni centar</string>
     <string name="settings_overview_subtitle">Pregledajte svog pružatelja, zaštitu i postavke reprodukcije na jednom mjestu.</string>
@@ -867,8 +866,6 @@
     <string name="settings_theme_rose">Ruža</string>
     <string name="settings_theme_amoled_black">AMOLED crna</string>
     <string name="settings_theme_vintage">Vintage</string>
-    <string name="nav_addons">Stremio dodaci</string>
-    <string name="nav_extensions">Proširenja</string>
 
     <string name="settings_sports_event_source">Izvor sportskih događaja</string>
     <string name="settings_sports_event_source_automatic">Automatski</string>

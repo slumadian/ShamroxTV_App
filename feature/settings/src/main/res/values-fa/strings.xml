@@ -563,7 +563,6 @@
     <string name="settings_startup_last_watched_live">پخش آخرین کانال زنده تماشاشده</string>
     <string name="nav_epg">راهنما</string>
     <string name="nav_downloads">دانلودها</string>
-    <string name="nav_plugins">افزونه‌ها</string>
     <string name="nav_settings">تنظیمات</string>
     <string name="settings_overview_title">مرکز کنترل</string>
     <string name="settings_overview_subtitle">ارائه‌دهنده، محافظت و پیکربندی پخش خود را در یک نگاه مرور کنید.</string>
@@ -858,8 +857,6 @@
     <string name="settings_recording_failure_output_too_slow">مقصد ضبط نتوانست با پخش زنده همگام بماند.</string>
     <string name="settings_hide_stremio_addons">پنهان کردن افزونه‌های سازگار با Stremio</string>
     <string name="settings_hide_stremio_addons_subtitle">مرور، نصب و تاریخچهٔ افزونه‌ها را پنهان می‌کند. افزونه‌های نصب‌شده حفظ می‌شوند.</string>
-    <string name="nav_addons">افزونه‌های Stremio</string>
-    <string name="nav_extensions">افزونه‌ها</string>
     <string name="settings_theme_forest">جنگل</string>
     <string name="settings_theme_sunset">غروب</string>
     <string name="settings_theme_ocean">اقیانوس</string>

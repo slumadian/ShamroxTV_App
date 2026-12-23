@@ -11,8 +11,6 @@
     <string name="stremio_media_series">sarja</string>
     <string name="stremio_continue_watching">Jatka katselua</string>
     <string name="stremio_cancel">Peruuta</string>
-  <string name="extensions_tab_plugins">Liitännäiset</string>
-  <string name="extensions_tab_stremio_addons">Stremio-lisäosat</string>
   <string name="stremio_add">Lisää Stremio-lisäosa</string>
   <string name="stremio_installed_count">Stremio-lisäosat · %1$d asennettu</string>
     <string name="stremio_item_find_streams">Etsi toistolähteitä</string>

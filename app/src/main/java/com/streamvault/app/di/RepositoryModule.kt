@@ -31,7 +31,6 @@ import com.streamvault.domain.repository.*
 import com.streamvault.domain.manager.BackupRestoreStatusStore
 import com.streamvault.data.manager.BackupRestoreStatusStoreImpl
 import com.streamvault.domain.provider.ProviderCapabilityRegistry
-import com.streamvault.domain.provider.ProviderSourceRegistry
 import com.streamvault.domain.provider.PlayerPlaybackResolver
 import com.streamvault.domain.settings.PlayerPreferences
 import com.streamvault.domain.settings.SettingsPreferences
@@ -40,7 +39,6 @@ import com.streamvault.domain.sports.provider.SportsScoreSourceSettings
 import com.streamvault.domain.sports.provider.SportsStandingsSourceSettings
 import com.streamvault.domain.sports.provider.SportsMetadataSourceSettings
 import com.streamvault.app.playback.AppPlayerPlaybackResolver
-import com.streamvault.app.plugins.StreamVaultPluginManager
 import dagger.Binds
 import dagger.Module
 import dagger.Provides
@@ -185,9 +183,6 @@ abstract class RepositoryModule {
 
     @Binds @Singleton
     abstract fun bindCredentialCrypto(impl: AndroidKeystoreCredentialCrypto): CredentialCrypto
-
-    @Binds @Singleton
-    abstract fun bindProviderSourceRegistry(impl: StreamVaultPluginManager): ProviderSourceRegistry
 
     @Binds @Singleton
     abstract fun bindPlaybackObservationSink(impl: PlaybackObservationCoordinator): PlaybackObservationSink

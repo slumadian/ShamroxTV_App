@@ -11,8 +11,6 @@
     <string name="stremio_media_series">Seria</string>
     <string name="stremio_continue_watching">Continuați vizionarea</string>
     <string name="stremio_cancel">Anulează</string>
-  <string name="extensions_tab_plugins">Pluginuri</string>
-  <string name="extensions_tab_stremio_addons">Extensii Stremio</string>
   <string name="stremio_add">Adaugă extensie Stremio</string>
   <string name="stremio_installed_count">Extensii Stremio · %1$d instalate</string>
     <string name="stremio_item_find_streams">Caută surse de redare</string>

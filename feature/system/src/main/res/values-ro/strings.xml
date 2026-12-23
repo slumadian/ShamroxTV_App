@@ -33,24 +33,5 @@
   <string name="download_resume">Reluați</string>
   <string name="download_delete">Ștergeți</string>
   <string name="downloads_resumed">Descărcare reluată</string>
-  <string name="extensions_tab_plugins">Pluginuri</string>
-  <string name="extensions_tab_stremio_addons">Extensii Stremio</string>
-  <string name="plugins_add">Adaugă plugin</string>
-  <string name="plugins_refresh">Verifică pluginurile instalate</string>
-  <string name="plugins_installed_count">Pluginuri · %1$d instalate</string>
-  <string name="plugins_configure">Configurează</string>
-    <string name="extensions_title">Extensii</string>
-    <string name="plugins_section_description">Adaugă funcționalități la Sokatito cu aplicații companion Android.</string>
-    <string name="plugins_install_url">Instalează plugin de la URL</string>
-    <string name="plugins_install_file">Instalează plugin din APK</string>
-    <string name="plugins_install_hint">Folosește un fișier APK sau un link direct de descărcare APK. Pentru URL-urile de manifest ale extensiilor Stremio, folosește fila Extensii Stremio.</string>
-    <string name="plugins_empty_title">Niciun plugin instalat</string>
-    <string name="plugins_empty_description">Instalează o aplicație companion Sokatito compatibilă sau verifică din nou pentru un plugin instalat în afara Sokatito.</string>
-    <string name="plugins_provider_sources_count">%1$d surse de furnizori disponibile</string>
-    <string name="plugins_details">Detalii</string>
-    <string name="plugins_hide_details">Ascunde detaliile</string>
-    <string name="plugins_back_to_plugins">Înapoi la Pluginuri</string>
-    <string name="plugins_refresh_configuration">Reîmprospătează</string>
-    <string name="plugins_save_configuration">Salvează</string>
 <string name="welcome_dont_ask_again">Nu mă mai întreba</string>
 </resources>

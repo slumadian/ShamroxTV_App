@@ -502,7 +502,6 @@
     <string name="settings_startup_last_watched_live">A legutóbb nézett élő csatorna lejátszása</string>
     <string name="nav_epg">Műsorújság</string>
     <string name="nav_downloads">Letöltések</string>
-    <string name="nav_plugins">Bővítmények</string>
     <string name="nav_settings">Beállítások elemre</string>
     <string name="settings_overview_title">Vezérlőközpont</string>
     <string name="settings_overview_subtitle">Ellenőrizze áttekintve a szolgáltatót, a védelmet és a lejátszási beállításokat.</string>
@@ -864,8 +863,6 @@
     <string name="settings_theme_rose">Rózsa</string>
     <string name="settings_theme_amoled_black">AMOLED fekete</string>
     <string name="settings_theme_vintage">Vintage</string>
-    <string name="nav_addons">Stremio-kiegészítők</string>
-    <string name="nav_extensions">Kiterjesztések</string>
 
     <string name="settings_sports_event_source">Sportesemények forrása</string>
     <string name="settings_sports_event_source_automatic">Automatikus</string>

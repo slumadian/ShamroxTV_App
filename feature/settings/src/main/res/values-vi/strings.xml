@@ -502,7 +502,6 @@
     <string name="settings_startup_last_watched_live">Phát kênh trực tiếp xem gần nhất</string>
     <string name="nav_epg">Hướng dẫn</string>
     <string name="nav_downloads">Tải xuống</string>
-    <string name="nav_plugins">Tiện ích</string>
     <string name="nav_settings">Cài đặt</string>
     <string name="settings_overview_title">Trung tâm điều khiển</string>
     <string name="settings_overview_subtitle">Xem nhanh nhà cung cấp, bảo vệ và thiết lập phát lại của bạn.</string>
@@ -861,8 +860,6 @@
     <string name="settings_theme_rose">Hoa hồng</string>
     <string name="settings_theme_amoled_black">AMOLED đen</string>
     <string name="settings_theme_vintage">Vintage</string>
-    <string name="nav_addons">Tiện ích Stremio</string>
-    <string name="nav_extensions">Tiện ích mở rộng</string>
 
     <string name="settings_sports_event_source">Nguồn sự kiện thể thao</string>
     <string name="settings_sports_event_source_automatic">Tự động</string>

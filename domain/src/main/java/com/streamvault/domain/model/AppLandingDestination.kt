@@ -10,8 +10,6 @@ enum class AppLandingDestination(val storageValue: String) {
     SERIES("series"),
     GUIDE("guide"),
     DOWNLOADS("downloads"),
-    PLUGINS("plugins"),
-    ADDONS("addons"),
     SETTINGS("settings");
 
     companion object {

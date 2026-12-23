@@ -502,7 +502,6 @@
     <string name="settings_startup_last_watched_live">Αναπαραγωγή τελευταίου καναλιού που παρακολουθήσατε</string>
     <string name="nav_epg">Οδηγός</string>
     <string name="nav_downloads">Λήψεις</string>
-    <string name="nav_plugins">Πρόσθετα</string>
     <string name="nav_settings">Ρυθμίσεις</string>
     <string name="settings_overview_title">Κέντρο ελέγχου</string>
     <string name="settings_overview_subtitle">Ελέγξτε με μια ματιά τον πάροχο, την προστασία και τις ρυθμίσεις αναπαραγωγής.</string>
@@ -858,8 +857,6 @@
     <string name="settings_recording_failure_output_too_slow">Ο προορισμός εγγραφής δεν μπόρεσε να συμβαδίσει με τη ζωντανή αναπαραγωγή.</string>
     <string name="settings_hide_stremio_addons">Απόκρυψη πρόσθετων Stremio</string>
     <string name="settings_hide_stremio_addons_subtitle">Απόκρυψη περιήγησης, εγκατάστασης και ιστορικού πρόσθετων. Τα εγκατεστημένα πρόσθετα διατηρούνται.</string>
-    <string name="nav_addons">Πρόσθετα Stremio</string>
-    <string name="nav_extensions">Επεκτάσεις</string>
     <string name="settings_theme_forest">Δάσος</string>
     <string name="settings_theme_sunset">Ηλιοβασίλεμα</string>
     <string name="settings_theme_ocean">Ωκεανός</string>

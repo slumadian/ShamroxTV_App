@@ -11,8 +11,6 @@
     <string name="stremio_media_series">sorozat</string>
     <string name="stremio_continue_watching">Folytassa a nézést</string>
     <string name="stremio_cancel">Mégse</string>
-  <string name="extensions_tab_plugins">Bővítmények</string>
-  <string name="extensions_tab_stremio_addons">Stremio-kiegészítők</string>
   <string name="stremio_add">Stremio-kiegészítő hozzáadása</string>
   <string name="stremio_installed_count">Stremio-kiegészítők · %1$d telepítve</string>
     <string name="stremio_item_find_streams">Lejátszási források keresése</string>
