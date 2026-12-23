@@ -52,12 +52,5 @@
   <string name="plugins_refresh">بررسی افزونه‌های نصب‌شده</string>
   <string name="plugins_installed_count">افزونه‌ها · %1$d نصب‌شده</string>
   <string name="plugins_configure">پیکربندی</string>
-    <string name="torrent_cache_title">حافظه موقت تورنت</string>
-    <string name="torrent_cache_description">داده موقت برای پخش تورنت با محدودیت ۸ گیگابایت. دانلودهای ذخیره‌شده جدا هستند.</string>
-    <string name="torrent_cache_usage">مصرف‌شده: %1$s از %2$s · فضای خالی: %3$s</string>
-    <string name="torrent_cache_clear">پاک کردن حافظه موقت</string>
-    <string name="torrent_cache_confirm_message">داده موقت تورنت حذف شود؟ دانلودهای ذخیره‌شده حذف نمی‌شوند.</string>
-    <string name="torrent_cache_active">پیش از پاک کردن حافظه موقت، پخش تورنت را متوقف کنید.</string>
-    <string name="torrent_cache_clear_failed">پاک کردن حافظه موقت انجام نشد.</string>
 <string name="welcome_dont_ask_again">دیگر از من نپرس</string>
 </resources>

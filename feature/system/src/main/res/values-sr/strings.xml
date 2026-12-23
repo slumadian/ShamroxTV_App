@@ -39,13 +39,6 @@
   <string name="plugins_refresh">Провери инсталиране прикључке</string>
   <string name="plugins_installed_count">Прикључци · %1$d инсталирано</string>
   <string name="plugins_configure">Подеси</string>
-    <string name="torrent_cache_title">Привремени кеш за торенте</string>
-    <string name="torrent_cache_description">Привремени подаци за стримовање торената са ограничењем од 8 GB. Сачувана преузимања су одвојена.</string>
-    <string name="torrent_cache_usage">Заузето: %1$s од %2$s · Слободно: %3$s</string>
-    <string name="torrent_cache_clear">Обриши кеш</string>
-    <string name="torrent_cache_confirm_message">Уклонити привремене податке торената? Сачувана преузимања неће бити обрисана.</string>
-    <string name="torrent_cache_active">Зауставите репродукцију торента пре брисања кеша.</string>
-    <string name="torrent_cache_clear_failed">Привремени кеш није могуће обрисати.</string>
     <string name="extensions_title">Проширења</string>
     <string name="plugins_section_description">Додајте функције у Sokatito уз пратеће Android апликације.</string>
     <string name="plugins_install_url">Инсталирај прикључак са URL-а</string>

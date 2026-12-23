@@ -25,7 +25,6 @@ import com.streamvault.domain.model.DownloadStatus
 import com.streamvault.domain.model.DownloadSourceType
 import com.streamvault.domain.model.DownloadStorageConfig
 import com.streamvault.domain.model.Result
-import com.streamvault.domain.manager.TorrentDownloadStreamResolver
 import com.streamvault.domain.repository.DownloadManager
 import dagger.hilt.android.qualifiers.ApplicationContext
 import java.io.File
@@ -65,7 +64,6 @@ class DownloadManagerImpl @Inject constructor(
     private val preferencesRepository: PreferencesRepository,
     private val okHttpClient: OkHttpClient,
     private val xtreamStreamUrlResolver: XtreamStreamUrlResolver,
-    private val torrentDownloadStreamResolver: TorrentDownloadStreamResolver,
     private val applicationScope: CoroutineScope
 ) : DownloadManager {
 
@@ -381,6 +379,9 @@ class DownloadManagerImpl @Inject constructor(
                 )
                 downloadDao.update(current)
             }
+            if (current.sourceType == DownloadSourceType.TORRENT_MAGNET.name) {
+                throw ProtocolException("Unsupported download source")
+            }
             val resolvedStream = resolveFreshDownloadStream(current)
             val requestUrl = resolvedStream?.url?.takeIf { it.isNotBlank() } ?: current.streamUrl
             if (current.sourceType == DownloadSourceType.PROVIDER.name && requestUrl != current.streamUrl) {
@@ -653,9 +654,7 @@ class DownloadManagerImpl @Inject constructor(
                 url = entity.streamUrl,
                 headers = entity.requestHeaders()
             )
-            DownloadSourceType.TORRENT_MAGNET -> ResolvedStreamUrl(
-                url = torrentDownloadStreamResolver.resolve(entity.streamUrl)
-            )
+            else -> null
         }
     }
 

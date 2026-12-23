@@ -39,13 +39,6 @@
   <string name="plugins_refresh">Sjekk installerte programtillegg</string>
   <string name="plugins_installed_count">Programtillegg · %1$d installert</string>
   <string name="plugins_configure">Konfigurer</string>
-    <string name="torrent_cache_title">Midlertidig torrentbuffer</string>
-    <string name="torrent_cache_description">Midlertidige data for torrentstrømming med en grense på 8 GB. Lagrede nedlastinger er separate.</string>
-    <string name="torrent_cache_usage">Brukt: %1$s av %2$s · Ledig: %3$s</string>
-    <string name="torrent_cache_clear">Tøm buffer</string>
-    <string name="torrent_cache_confirm_message">Fjerne midlertidige torrentdata? Lagrede nedlastinger slettes ikke.</string>
-    <string name="torrent_cache_active">Stopp torrentavspillingen før du tømmer bufferen.</string>
-    <string name="torrent_cache_clear_failed">Den midlertidige bufferen kunne ikke tømmes.</string>
     <string name="extensions_title">Utvidelser</string>
     <string name="plugins_section_description">Legg til funksjoner i Sokatito med ledsagerapper for Android.</string>
     <string name="plugins_install_url">Installer programtillegg fra URL</string>

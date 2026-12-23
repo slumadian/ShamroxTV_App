@@ -39,13 +39,6 @@
   <string name="plugins_refresh">Controlla plugin installati</string>
   <string name="plugins_installed_count">Plugin · %1$d installati</string>
   <string name="plugins_configure">Configura</string>
-    <string name="torrent_cache_title">Cache temporanea torrent</string>
-    <string name="torrent_cache_description">Dati temporanei per lo streaming dei torrent, con limite di 8 GB. I download salvati sono separati.</string>
-    <string name="torrent_cache_usage">Usato: %1$s di %2$s · Libero: %3$s</string>
-    <string name="torrent_cache_clear">Svuota cache</string>
-    <string name="torrent_cache_confirm_message">Rimuovere i dati torrent temporanei? I download salvati non verranno eliminati.</string>
-    <string name="torrent_cache_active">Interrompi la riproduzione del torrent prima di svuotare la cache.</string>
-    <string name="torrent_cache_clear_failed">Impossibile svuotare la cache temporanea.</string>
     <string name="extensions_title">Estensioni</string>
     <string name="plugins_section_description">Aggiungi funzionalità a Sokatito con app Android complementari.</string>
     <string name="plugins_install_url">Installa plugin da URL</string>

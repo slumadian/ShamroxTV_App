@@ -39,13 +39,6 @@
   <string name="plugins_refresh">Comprobar plugins instalados</string>
   <string name="plugins_installed_count">Plugins · %1$d instalados</string>
   <string name="plugins_configure">Configurar</string>
-    <string name="torrent_cache_title">Caché temporal de torrents</string>
-    <string name="torrent_cache_description">Datos temporales para reproducir torrents con un límite de 8 GB. Las descargas guardadas son independientes.</string>
-    <string name="torrent_cache_usage">Usado: %1$s de %2$s · Libre: %3$s</string>
-    <string name="torrent_cache_clear">Borrar caché</string>
-    <string name="torrent_cache_confirm_message">¿Quitar los datos temporales de torrents? Las descargas guardadas no se borrarán.</string>
-    <string name="torrent_cache_active">Detén la reproducción del torrent antes de borrar la caché.</string>
-    <string name="torrent_cache_clear_failed">No se pudo borrar la caché temporal.</string>
     <string name="extensions_title">Extensiones</string>
     <string name="plugins_section_description">Añade funciones a Sokatito con aplicaciones Android complementarias.</string>
     <string name="plugins_install_url">Instalar plugin desde URL</string>

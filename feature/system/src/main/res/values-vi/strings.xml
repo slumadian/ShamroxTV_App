@@ -39,13 +39,6 @@
   <string name="plugins_refresh">Kiểm tra trình cắm đã cài</string>
   <string name="plugins_installed_count">Trình cắm · %1$d đã cài</string>
   <string name="plugins_configure">Cấu hình</string>
-    <string name="torrent_cache_title">Bộ nhớ đệm torrent tạm thời</string>
-    <string name="torrent_cache_description">Dữ liệu tạm thời để phát torrent, giới hạn 8 GB. Nội dung đã tải xuống được lưu riêng.</string>
-    <string name="torrent_cache_usage">Đã dùng: %1$s / %2$s · Trống: %3$s</string>
-    <string name="torrent_cache_clear">Xóa bộ nhớ đệm</string>
-    <string name="torrent_cache_confirm_message">Xóa dữ liệu torrent tạm thời? Nội dung đã tải xuống sẽ không bị xóa.</string>
-    <string name="torrent_cache_active">Hãy dừng phát torrent trước khi xóa bộ nhớ đệm.</string>
-    <string name="torrent_cache_clear_failed">Không thể xóa bộ nhớ đệm tạm thời.</string>
     <string name="extensions_title">Tiện ích mở rộng</string>
     <string name="plugins_section_description">Thêm tính năng cho Sokatito bằng các ứng dụng Android đồng hành.</string>
     <string name="plugins_install_url">Cài trình cắm từ URL</string>

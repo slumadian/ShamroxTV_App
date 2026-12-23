@@ -39,13 +39,6 @@
   <string name="plugins_refresh">Kontrollo shtojcat e instaluara</string>
   <string name="plugins_installed_count">Shtojcat · %1$d të instaluara</string>
   <string name="plugins_configure">Konfiguro</string>
-    <string name="torrent_cache_title">Memoria e përkohshme e torrenteve</string>
-    <string name="torrent_cache_description">Të dhëna të përkohshme për transmetimin e torrenteve me kufi 8 GB. Shkarkimet e ruajtura janë të ndara.</string>
-    <string name="torrent_cache_usage">Përdorur: %1$s nga %2$s · Lirë: %3$s</string>
-    <string name="torrent_cache_clear">Pastro memorien</string>
-    <string name="torrent_cache_confirm_message">Të hiqen të dhënat e përkohshme të torrentit? Shkarkimet e ruajtura nuk do të fshihen.</string>
-    <string name="torrent_cache_active">Ndalo luajtjen e torrentit para pastrimit të memories.</string>
-    <string name="torrent_cache_clear_failed">Memoria e përkohshme nuk mund të pastrohej.</string>
     <string name="extensions_title">Zgjerimet</string>
     <string name="plugins_section_description">Shto funksione në Sokatito me aplikacione shoqëruese Android.</string>
     <string name="plugins_install_url">Instalo shtojcë nga URL</string>

@@ -39,13 +39,6 @@
   <string name="plugins_refresh">檢查已安裝的外掛程式</string>
   <string name="plugins_installed_count">外掛程式 · 已安裝 %1$d 個</string>
   <string name="plugins_configure">設定</string>
-    <string name="torrent_cache_title">暫存 Torrent 快取</string>
-    <string name="torrent_cache_description">用於 Torrent 串流播放的暫存資料，上限為 8 GB。已儲存的下載內容會另外保留。</string>
-    <string name="torrent_cache_usage">已使用：%1$s / %2$s · 可用：%3$s</string>
-    <string name="torrent_cache_clear">清除快取</string>
-    <string name="torrent_cache_confirm_message">要移除暫存 Torrent 資料嗎？不會刪除已儲存的下載內容。</string>
-    <string name="torrent_cache_active">請先停止 Torrent 播放，再清除快取。</string>
-    <string name="torrent_cache_clear_failed">無法清除暫存快取。</string>
     <string name="extensions_title">擴充功能</string>
     <string name="plugins_section_description">透過相容的 Android 應用程式為 Sokatito 新增功能。</string>
     <string name="plugins_install_url">從 URL 安裝外掛程式</string>

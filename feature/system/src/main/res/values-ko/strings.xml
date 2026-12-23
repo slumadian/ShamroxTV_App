@@ -39,13 +39,6 @@
   <string name="plugins_refresh">설치된 플러그인 확인</string>
   <string name="plugins_installed_count">플러그인 · %1$d개 설치됨</string>
   <string name="plugins_configure">설정</string>
-    <string name="torrent_cache_title">임시 토렌트 캐시</string>
-    <string name="torrent_cache_description">토렌트 스트리밍용 임시 데이터입니다(최대 8GB). 저장된 다운로드와는 별개입니다.</string>
-    <string name="torrent_cache_usage">사용량: %1$s / %2$s · 여유 공간: %3$s</string>
-    <string name="torrent_cache_clear">캐시 지우기</string>
-    <string name="torrent_cache_confirm_message">임시 토렌트 데이터를 삭제할까요? 저장된 다운로드는 삭제되지 않습니다.</string>
-    <string name="torrent_cache_active">캐시를 지우기 전에 토렌트 재생을 중지하세요.</string>
-    <string name="torrent_cache_clear_failed">임시 캐시를 지우지 못했습니다.</string>
     <string name="extensions_title">확장 기능</string>
     <string name="plugins_section_description">동반 Android 앱으로 Sokatito에 기능을 추가하세요.</string>
     <string name="plugins_install_url">URL에서 플러그인 설치</string>

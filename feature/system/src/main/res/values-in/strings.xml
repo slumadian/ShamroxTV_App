@@ -39,13 +39,6 @@
   <string name="plugins_refresh">Periksa plugin terpasang</string>
   <string name="plugins_installed_count">Plugin · %1$d terpasang</string>
   <string name="plugins_configure">Konfigurasi</string>
-    <string name="torrent_cache_title">Cache torrent sementara</string>
-    <string name="torrent_cache_description">Data sementara untuk streaming torrent dengan batas 8 GB. Unduhan tersimpan terpisah.</string>
-    <string name="torrent_cache_usage">Terpakai: %1$s dari %2$s · Kosong: %3$s</string>
-    <string name="torrent_cache_clear">Hapus cache</string>
-    <string name="torrent_cache_confirm_message">Hapus data torrent sementara? Unduhan tersimpan tidak akan dihapus.</string>
-    <string name="torrent_cache_active">Hentikan pemutaran torrent sebelum menghapus cache.</string>
-    <string name="torrent_cache_clear_failed">Cache sementara tidak dapat dihapus.</string>
     <string name="extensions_title">Ekstensi</string>
     <string name="plugins_section_description">Tambahkan fitur ke Sokatito dengan aplikasi pendamping Android.</string>
     <string name="plugins_install_url">Pasang plugin dari URL</string>

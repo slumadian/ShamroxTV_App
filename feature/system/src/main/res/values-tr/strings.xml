@@ -39,13 +39,6 @@
   <string name="plugins_refresh">Yüklü eklentileri denetle</string>
   <string name="plugins_installed_count">Eklentiler · %1$d yüklü</string>
   <string name="plugins_configure">Yapılandır</string>
-    <string name="torrent_cache_title">Geçici torrent önbelleği</string>
-    <string name="torrent_cache_description">8 GB sınırı olan torrent akışı geçici verileri. Kaydedilen indirmeler ayrıdır.</string>
-    <string name="torrent_cache_usage">Kullanılan: %1$s / %2$s · Boş: %3$s</string>
-    <string name="torrent_cache_clear">Önbelleği temizle</string>
-    <string name="torrent_cache_confirm_message">Geçici torrent verileri kaldırılsın mı? Kaydedilen indirmeler silinmez.</string>
-    <string name="torrent_cache_active">Önbelleği temizlemeden önce torrent oynatmayı durdurun.</string>
-    <string name="torrent_cache_clear_failed">Geçici önbellek temizlenemedi.</string>
     <string name="extensions_title">Eklentiler</string>
     <string name="plugins_section_description">Android yardımcı uygulamalarıyla Sokatito\'a özellik ekleyin.</string>
     <string name="plugins_install_url">URL\'den eklenti yükle</string>

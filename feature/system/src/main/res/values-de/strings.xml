@@ -39,13 +39,6 @@
   <string name="plugins_refresh">Installierte Plugins prüfen</string>
   <string name="plugins_installed_count">Plugins · %1$d installiert</string>
   <string name="plugins_configure">Konfigurieren</string>
-    <string name="torrent_cache_title">Temporärer Torrent-Cache</string>
-    <string name="torrent_cache_description">Temporäre Daten für Torrent-Streaming mit einem Limit von 8 GB. Gespeicherte Downloads sind getrennt.</string>
-    <string name="torrent_cache_usage">Belegt: %1$s von %2$s · Frei: %3$s</string>
-    <string name="torrent_cache_clear">Cache leeren</string>
-    <string name="torrent_cache_confirm_message">Temporäre Torrent-Daten entfernen? Gespeicherte Downloads werden nicht gelöscht.</string>
-    <string name="torrent_cache_active">Beende die Torrent-Wiedergabe, bevor du den Cache leerst.</string>
-    <string name="torrent_cache_clear_failed">Der temporäre Cache konnte nicht geleert werden.</string>
     <string name="extensions_title">Erweiterungen</string>
     <string name="plugins_section_description">Erweitere Sokatito mit begleitenden Android-Apps um neue Funktionen.</string>
     <string name="plugins_install_url">Plugin von URL installieren</string>

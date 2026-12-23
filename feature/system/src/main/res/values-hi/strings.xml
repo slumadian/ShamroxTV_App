@@ -39,13 +39,6 @@
   <string name="plugins_refresh">इंस्टॉल किए गए प्लगइन जाँचें</string>
   <string name="plugins_installed_count">प्लगइन · %1$d इंस्टॉल किए गए</string>
   <string name="plugins_configure">कॉन्फ़िगर करें</string>
-    <string name="torrent_cache_title">अस्थायी टोरेंट कैश</string>
-    <string name="torrent_cache_description">टोरेंट स्ट्रीमिंग के लिए अस्थायी डेटा, 8 GB सीमा तक। सेव किए गए डाउनलोड अलग हैं।</string>
-    <string name="torrent_cache_usage">उपयोग: %1$s / %2$s · खाली: %3$s</string>
-    <string name="torrent_cache_clear">कैश साफ़ करें</string>
-    <string name="torrent_cache_confirm_message">अस्थायी टोरेंट डेटा हटाएँ? सेव किए गए डाउनलोड नहीं हटेंगे.</string>
-    <string name="torrent_cache_active">कैश साफ़ करने से पहले टोरेंट प्लेबैक रोकें.</string>
-    <string name="torrent_cache_clear_failed">अस्थायी कैश साफ़ नहीं किया जा सका।</string>
     <string name="extensions_title">एक्सटेंशन</string>
     <string name="plugins_section_description">कंपैनियन Android ऐप्स के साथ Sokatito में सुविधाएँ जोड़ें।</string>
     <string name="plugins_install_url">URL से प्लगइन इंस्टॉल करें</string>

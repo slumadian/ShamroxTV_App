@@ -39,13 +39,6 @@
   <string name="plugins_refresh">Semak pemalam dipasang</string>
   <string name="plugins_installed_count">Pemalam · %1$d dipasang</string>
   <string name="plugins_configure">Konfigurasi</string>
-    <string name="torrent_cache_title">Cache torrent sementara</string>
-    <string name="torrent_cache_description">Data sementara untuk penstriman torrent dengan had 8 GB. Muat turun tersimpan adalah berasingan.</string>
-    <string name="torrent_cache_usage">Digunakan: %1$s daripada %2$s · Kosong: %3$s</string>
-    <string name="torrent_cache_clear">Kosongkan cache</string>
-    <string name="torrent_cache_confirm_message">Buang data torrent sementara? Muat turun tersimpan tidak akan dipadamkan.</string>
-    <string name="torrent_cache_active">Hentikan main balik torrent sebelum mengosongkan cache.</string>
-    <string name="torrent_cache_clear_failed">Cache sementara tidak dapat dikosongkan.</string>
 
     <string name="extensions_title">Sambungan</string>
     <string name="plugins_section_description">Tambah ciri pada Sokatito dengan aplikasi pendamping Android.</string>

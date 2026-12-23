@@ -39,13 +39,6 @@
   <string name="plugins_refresh">Geïnstalleerde plugins controleren</string>
   <string name="plugins_installed_count">Plugins · %1$d geïnstalleerd</string>
   <string name="plugins_configure">Configureren</string>
-    <string name="torrent_cache_title">Tijdelijke torrentcache</string>
-    <string name="torrent_cache_description">Tijdelijke gegevens voor torrentstreaming met een limiet van 8 GB. Opgeslagen downloads staan hier los van.</string>
-    <string name="torrent_cache_usage">Gebruikt: %1$s van %2$s · Vrij: %3$s</string>
-    <string name="torrent_cache_clear">Cache wissen</string>
-    <string name="torrent_cache_confirm_message">Tijdelijke torrentgegevens verwijderen? Opgeslagen downloads worden niet verwijderd.</string>
-    <string name="torrent_cache_active">Stop de torrentweergave voordat je de cache wist.</string>
-    <string name="torrent_cache_clear_failed">De tijdelijke cache kan niet worden gewist.</string>
     <string name="extensions_title">Extensies</string>
     <string name="plugins_section_description">Voeg functies toe aan Sokatito met begeleidende Android-apps.</string>
     <string name="plugins_install_url">Plugin installeren vanaf URL</string>

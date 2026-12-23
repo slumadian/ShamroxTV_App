@@ -39,13 +39,6 @@
   <string name="plugins_refresh">Tarkista asennetut liitännäiset</string>
   <string name="plugins_installed_count">Liitännäiset · %1$d asennettu</string>
   <string name="plugins_configure">Määritä</string>
-    <string name="torrent_cache_title">Torrentin väliaikaisvälimuisti</string>
-    <string name="torrent_cache_description">Torrenttien suoratoiston väliaikaiset tiedot, enintään 8 Gt. Tallennetut lataukset ovat erillisiä.</string>
-    <string name="torrent_cache_usage">Käytössä: %1$s / %2$s · Vapaana: %3$s</string>
-    <string name="torrent_cache_clear">Tyhjennä välimuisti</string>
-    <string name="torrent_cache_confirm_message">Poistetaanko torrentin väliaikaiset tiedot? Tallennettuja latauksia ei poisteta.</string>
-    <string name="torrent_cache_active">Pysäytä torrentin toisto ennen välimuistin tyhjentämistä.</string>
-    <string name="torrent_cache_clear_failed">Väliaikaisen välimuistin tyhjentäminen epäonnistui.</string>
     <string name="extensions_title">Laajennukset</string>
     <string name="plugins_section_description">Lisää ominaisuuksia Sokatitoiin kumppani-Android-sovelluksilla.</string>
     <string name="plugins_install_url">Asenna liitännäinen URL-osoitteesta</string>
