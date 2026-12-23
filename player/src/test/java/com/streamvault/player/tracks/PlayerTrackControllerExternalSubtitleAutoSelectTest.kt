@@ -9,6 +9,7 @@ import androidx.media3.common.TrackSelectionParameters
 import androidx.media3.common.Tracks
 import androidx.media3.exoplayer.ExoPlayer
 import com.google.common.truth.Truth.assertThat
+import com.streamvault.domain.settings.PlaybackQualityConstraintSource
 import com.streamvault.domain.settings.VodTrackPreference
 import com.streamvault.domain.settings.VodTrackPreferences
 import com.streamvault.player.DEVICE_SUBTITLE_TRACK_ID
@@ -18,8 +19,10 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
+import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
+@Config(sdk = [35])
 class PlayerTrackControllerExternalSubtitleAutoSelectTest {
     private val context: Context = RuntimeEnvironment.getApplication()
     private val controller = PlayerTrackController(context)
@@ -114,5 +117,24 @@ class PlayerTrackControllerExternalSubtitleAutoSelectTest {
         controller.applyPendingExternalSubtitleAutoSelect(player)
 
         assertThat(parameters.overrides).isEmpty()
+    }
+
+    @Test
+    fun `low memory applies an upfront hard video height and bitrate ceiling`() {
+        val lowMemoryController = PlayerTrackController(context, lowMemoryTrackSelectionCapEnabled = true)
+        parameters = TrackSelectionParameters.Builder(context)
+            .setMaxVideoSize(3840, 2160)
+            .setMaxVideoBitrate(40_000_000)
+            .build()
+
+        lowMemoryController.applyInitialParameters(player, constrainResolutionForMultiView = false)
+
+        assertThat(parameters.maxVideoHeight).isEqualTo(720)
+        assertThat(parameters.maxVideoBitrate).isEqualTo(4_000_000)
+        assertThat(lowMemoryController.qualityPolicySnapshot(false, false).constraints.map { it.source })
+            .contains(PlaybackQualityConstraintSource.LOW_MEMORY)
+        assertThat(lowMemoryController.qualityPolicySnapshot(false, false).limit.maxVideoHeight).isEqualTo(720)
+        assertThat(lowMemoryController.qualityPolicySnapshot(false, false).limit.maxVideoBitrateBps)
+            .isEqualTo(4_000_000L)
     }
 }

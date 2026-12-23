@@ -89,13 +89,13 @@ class Media3PlayerEngineDecodePressureTest {
         }
     }
 
-    @Test fun `manual choice removes policy subset and survives further pressure`() {
+    @Test fun `manual choice within the effective ceiling survives further pressure`() {
         install()
         (0L..21).forEach(::tick)
-        engine.selectVideoTrack("high")
-        assertThat(params.overrides[group]?.trackIndices).containsExactly(0)
+        engine.selectVideoTrack("low")
+        assertThat(params.overrides[group]?.trackIndices).containsExactly(2)
         (22L..55).forEach(::tick)
-        assertThat(params.overrides[group]?.trackIndices).containsExactly(0)
+        assertThat(params.overrides[group]?.trackIndices).containsExactly(2)
     }
 
     @Test fun `seek discards incomplete observation windows`() {

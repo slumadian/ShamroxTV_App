@@ -164,6 +164,7 @@ class Media3PlayerEngine @Inject constructor(
 
     companion object {
         private const val TAG = "Media3PlayerEngine"
+        private const val LOW_MEMORY_TRACK_SELECTION_MAX_HEAP_BYTES = 256L * 1024L * 1024L
         private const val LEGACY_TEXTURE_VIEW_MAX_SDK = Build.VERSION_CODES.N_MR1
         private const val FIRE_TV_MEDIATEK_TEXTURE_VIEW_MAX_SDK = Build.VERSION_CODES.P
         private const val TEXTURE_VIEW_STARTUP_TIMEOUT_MS = 9_000L
@@ -282,6 +283,9 @@ class Media3PlayerEngine @Inject constructor(
         val lowRam = activityManager?.isLowRamDevice ?: false
         lowRam || memoryClassMb <= 256
     }
+    private val isLowMemoryTrackSelectionDevice =
+        isLowMemoryPlaybackDevice ||
+            Runtime.getRuntime().maxMemory() <= LOW_MEMORY_TRACK_SELECTION_MAX_HEAP_BYTES
 
     private val _playbackState = MutableStateFlow(PlaybackState.IDLE)
     override val playbackState: StateFlow<PlaybackState> = _playbackState.asStateFlow()
@@ -341,7 +345,7 @@ class Media3PlayerEngine @Inject constructor(
 
     private val subtitleStyleController = SubtitleStyleController()
     private val viewBinder = PlayerViewBinder(subtitleStyleController)
-    private val trackController = PlayerTrackController(context)
+    private val trackController = PlayerTrackController(context, isLowMemoryTrackSelectionDevice)
     private val ffmpegExtensionSupport = FfmpegExtensionSupport()
     private var ffmpegAvailability = ffmpegExtensionSupport.availability()
     override val availableAudioTracks: StateFlow<List<PlayerTrack>> = trackController.availableAudioTracks

@@ -14,6 +14,7 @@ import com.streamvault.domain.settings.VodTrackPreferences
 import com.streamvault.domain.settings.PlaybackConnectionType
 import com.streamvault.domain.settings.PlaybackQualityConstraint
 import com.streamvault.domain.settings.PlaybackQualityConstraintSource
+import com.streamvault.domain.settings.PlaybackQualityLimit
 import com.streamvault.domain.settings.PlaybackQualityPolicyInput
 import com.streamvault.domain.settings.PlaybackQualityPolicyResolver
 import com.streamvault.domain.settings.PlaybackQualityPreferences
@@ -31,7 +32,8 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 
 class PlayerTrackController(
-    private val context: Context
+    private val context: Context,
+    private val lowMemoryTrackSelectionCapEnabled: Boolean = false
 ) {
     private val _availableAudioTracks = MutableStateFlow<List<PlayerTrack>>(emptyList())
     val availableAudioTracks: StateFlow<List<PlayerTrack>> = _availableAudioTracks.asStateFlow()
@@ -590,6 +592,14 @@ class PlayerTrackController(
             else -> PlaybackConnectionType.UNCLASSIFIED
         }
         val runtimeConstraints = buildList {
+            if (lowMemoryTrackSelectionCapEnabled) {
+                add(
+                    PlaybackQualityConstraint(
+                        PlaybackQualityConstraintSource.LOW_MEMORY,
+                        PlaybackQualityLimit(maxVideoHeight = 720, maxVideoBitrateBps = 4_000_000L)
+                    )
+                )
+            }
             if (constrainResolutionForMultiView) {
                 add(
                     PlaybackQualityConstraint(
@@ -658,7 +668,8 @@ class PlayerTrackController(
     }
 
     private fun isRuntimeConstraint(source: PlaybackQualityConstraintSource): Boolean =
-        source == PlaybackQualityConstraintSource.MULTIVIEW ||
+        source == PlaybackQualityConstraintSource.LOW_MEMORY ||
+            source == PlaybackQualityConstraintSource.MULTIVIEW ||
             source == PlaybackQualityConstraintSource.COMPATIBILITY_MODE ||
             source == PlaybackQualityConstraintSource.DECODER_PRESSURE
 
