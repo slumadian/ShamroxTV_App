@@ -191,23 +191,38 @@ class SearchViewModel @Inject constructor(
                 )
             )
         } else {
-            searchContent(
-                providerId = provider.id,
-                query = query,
-                scope = tab.toSearchScope(),
-                maxResultsPerSection = MAX_RESULTS_PER_SECTION
-            ).map { results ->
+            val hiddenVisibility = combine(
+                preferencesRepository.getHiddenChannelIds(provider.id),
+                preferencesRepository.getHiddenCategoryIds(provider.id, ContentType.LIVE),
+                preferencesRepository.getHiddenCategoryIds(provider.id, ContentType.MOVIE),
+                preferencesRepository.getHiddenCategoryIds(provider.id, ContentType.SERIES)
+            ) { channelIds, liveCategoryIds, movieCategoryIds, seriesCategoryIds ->
+                SearchVisibility(channelIds, liveCategoryIds, movieCategoryIds, seriesCategoryIds)
+            }
+            combine(
+                searchContent(
+                    providerId = provider.id,
+                    query = query,
+                    scope = tab.toSearchScope(),
+                    maxResultsPerSection = MAX_RESULTS_PER_SECTION
+                ),
+                hiddenVisibility
+            ) { results, hidden ->
                 val filterAdult = !AdultContentVisibilityPolicy.showInAggregatedSurfaces(level)
                 SearchUiState(
-                    channels = if (filterAdult)
-                        results.channels.filterNot { it.isAdult || it.isUserProtected }
-                    else results.channels,
-                    movies = if (filterAdult)
-                        results.movies.filterNot { it.isAdult || it.isUserProtected }
-                    else results.movies,
-                    series = if (filterAdult)
-                        results.series.filterNot { it.isAdult || it.isUserProtected }
-                    else results.series,
+                    channels = results.channels.filter { channel ->
+                        channel.id !in hidden.channelIds &&
+                            channel.categoryId?.let { it in hidden.liveCategoryIds } != true &&
+                            (!filterAdult || (!channel.isAdult && !channel.isUserProtected))
+                    },
+                    movies = results.movies.filter { movie ->
+                        movie.categoryId?.let { it in hidden.movieCategoryIds } != true &&
+                            (!filterAdult || (!movie.isAdult && !movie.isUserProtected))
+                    },
+                    series = results.series.filter { series ->
+                        series.categoryId?.let { it in hidden.seriesCategoryIds } != true &&
+                            (!filterAdult || (!series.isAdult && !series.isUserProtected))
+                    },
                     isLoading = false,
                     hasSearched = true,
                     hasSearchError = results.isPartialResult &&
@@ -343,6 +358,13 @@ private data class SearchFilterParams(
     val tab: SearchTab,
     val level: Int,
     val unlockedCategoryIds: Set<Long>
+)
+
+private data class SearchVisibility(
+    val channelIds: Set<Long>,
+    val liveCategoryIds: Set<Long>,
+    val movieCategoryIds: Set<Long>,
+    val seriesCategoryIds: Set<Long>
 )
 
 enum class SearchTab(@get:StringRes val titleRes: Int) {

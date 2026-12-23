@@ -19,6 +19,7 @@ private const val PLAYBACK_NAVIGATION_TAG = "PlaybackNavigation"
 fun NavGraphBuilder.registerPlaybackGraph(
     actions: NavigationActions,
     platformHost: PlaybackPlatformHost?,
+    onOpenExternalPlayer: (String) -> Boolean,
     consumePlayerRequest: (NavBackStackEntry) -> PlayerNavigationRequest?
 ) {
     composable(PlaybackRoutePatterns.PLAYER) { backStackEntry ->
@@ -67,6 +68,7 @@ fun NavGraphBuilder.registerPlaybackGraph(
                 stremioPlaybackReference = safePlayerRequest.stremioPlaybackReference,
                 stremioMediaRequestHeaders = safePlayerRequest.stremioMediaRequestHeaders,
                 stremioInlineSubtitles = safePlayerRequest.stremioInlineSubtitles,
+                onOpenExternalPlayer = onOpenExternalPlayer,
                 onBack = { actions.returnTo(safePlayerRequest.returnDestination) },
                 playbackPlatformHost = platformHost,
                 splitScreenPlanner = { pendingChannel, onDismiss, onLaunch ->

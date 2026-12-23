@@ -2,6 +2,7 @@ package com.streamvault.feature.catalog.presentation.search
 
 import com.google.common.truth.Truth.assertThat
 import com.streamvault.domain.model.Channel
+import com.streamvault.domain.model.ContentType
 import com.streamvault.domain.model.Movie
 import com.streamvault.domain.model.LegacyProvider as Provider
 import com.streamvault.domain.model.ProviderType
@@ -55,6 +56,8 @@ class SearchViewModelTest {
         Dispatchers.setMain(StandardTestDispatcher())
         whenever(providerRepository.getActiveProvider()).thenReturn(flowOf(null))
         whenever(preferencesRepository.parentalControlLevel).thenReturn(flowOf(0))
+        whenever(preferencesRepository.getHiddenChannelIds(any())).thenReturn(flowOf(emptySet()))
+        whenever(preferencesRepository.getHiddenCategoryIds(any(), any())).thenReturn(flowOf(emptySet()))
         whenever(preferencesRepository.getRecentSearchQueries(any(), anyOrNull(), any())).thenReturn(flowOf(emptyList()))
         whenever(parentalControlManager.unlockedCategoriesForProvider(any())).thenReturn(flowOf(emptySet()))
         whenever(searchContent.invoke(any(), any(), any(), any())).thenReturn(flowOf(SearchContentResult()))
@@ -224,6 +227,67 @@ class SearchViewModelTest {
         assertThat(viewModel.uiState.value.movies.map { it.id }).containsExactly(2L)
         assertThat(viewModel.uiState.value.series.map { it.id }).containsExactly(3L)
         assertThat(viewModel.uiState.value.hasSearched).isTrue()
+        collectorJob.cancel()
+    }
+
+    @Test
+    fun `search excludes hidden channels and hidden categories by content type`() = runTest {
+        val providerId = 5L
+        whenever(providerRepository.getActiveProvider()).thenReturn(
+            flowOf(
+                Provider(
+                    id = providerId,
+                    name = "Provider",
+                    type = ProviderType.M3U,
+                    serverUrl = "http://test"
+                )
+            )
+        )
+        whenever(preferencesRepository.getHiddenChannelIds(providerId)).thenReturn(flowOf(setOf(1L)))
+        whenever(preferencesRepository.getHiddenCategoryIds(providerId, ContentType.LIVE))
+            .thenReturn(flowOf(setOf(11L)))
+        whenever(preferencesRepository.getHiddenCategoryIds(providerId, ContentType.MOVIE))
+            .thenReturn(flowOf(setOf(22L)))
+        whenever(preferencesRepository.getHiddenCategoryIds(providerId, ContentType.SERIES))
+            .thenReturn(flowOf(setOf(33L)))
+        whenever(searchContent.invoke(any(), any(), any(), any())).thenReturn(
+            flowOf(
+                SearchContentResult(
+                    channels = listOf(
+                        Channel(id = 1L, name = "Hidden channel", providerId = providerId),
+                        Channel(id = 2L, name = "Hidden category", categoryId = 11L, providerId = providerId),
+                        Channel(id = 3L, name = "Visible channel", providerId = providerId)
+                    ),
+                    movies = listOf(
+                        Movie(id = 4L, name = "Hidden movie", categoryId = 22L, providerId = providerId),
+                        Movie(id = 5L, name = "Visible movie", providerId = providerId)
+                    ),
+                    series = listOf(
+                        Series(id = 6L, name = "Hidden series", categoryId = 33L, providerId = providerId),
+                        Series(id = 7L, name = "Visible series", providerId = providerId)
+                    )
+                )
+            )
+        )
+
+        viewModel = SearchViewModel(
+            providerRepository,
+            searchContent,
+            preferencesRepository,
+            parentalControlManager,
+            favoriteRepository,
+            categoryRepository,
+            recordingManager
+        )
+        val collectorJob = backgroundScope.launch { viewModel.uiState.collect { } }
+        advanceUntilIdle()
+        viewModel.onQueryChange("news")
+        testScheduler.advanceTimeBy(400)
+        advanceUntilIdle()
+
+        assertThat(viewModel.uiState.value.channels.map { it.id }).containsExactly(3L)
+        assertThat(viewModel.uiState.value.movies.map { it.id }).containsExactly(5L)
+        assertThat(viewModel.uiState.value.series.map { it.id }).containsExactly(7L)
         collectorJob.cancel()
     }
 

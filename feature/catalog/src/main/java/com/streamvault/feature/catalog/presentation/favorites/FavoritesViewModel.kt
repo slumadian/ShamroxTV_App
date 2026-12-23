@@ -604,8 +604,9 @@ class FavoritesViewModel @Inject constructor(
             val channelIds = orderedFavorites.filter { it.contentType == ContentType.LIVE }.map { it.contentId }
             val movieIds = orderedFavorites.filter { it.contentType == ContentType.MOVIE }.map { it.contentId }
             val seriesIds = orderedFavorites.filter { it.contentType == ContentType.SERIES }.map { it.contentId }
+            val providerIds = orderedFavorites.map { it.providerId }.toSet()
 
-            combine(
+            val itemsFlow = combine(
                 playbackHistoryRepository.getRecentlyWatched(limit = 500),
                 if (channelIds.isEmpty()) flowOf(emptyList()) else channelRepository.getChannelsByIds(channelIds),
                 if (movieIds.isEmpty()) flowOf(emptyList()) else movieRepository.getMoviesByIds(movieIds),
@@ -652,7 +653,8 @@ class FavoritesViewModel @Inject constructor(
                                 subtitle = "Series",
                                 lastWatchedAt = historyMap[Triple(favorite.contentType, favorite.contentId, seriesItem.providerId)]?.lastWatchedAt ?: 0L,
                                 streamUrl = "",
-                                providerId = seriesItem.providerId
+                                providerId = seriesItem.providerId,
+                                categoryId = seriesItem.categoryId
                             )
                         }
 
@@ -661,6 +663,54 @@ class FavoritesViewModel @Inject constructor(
                     }
                 }
             }
+            combine(itemsFlow, observeProviderVisibility(providerIds)) { items, visibilityByProvider ->
+                items.filterNot { item ->
+                    visibilityByProvider[item.providerId]?.hides(item) == true
+                }
+            }
+        }
+    }
+
+    private fun observeProviderVisibility(
+        providerIds: Set<Long>
+    ): Flow<Map<Long, FavoriteVisibility>> {
+        if (providerIds.isEmpty()) return flowOf(emptyMap())
+        val providerVisibilityFlows = providerIds.map { providerId ->
+            combine(
+                preferencesRepository.getHiddenChannelIds(providerId),
+                preferencesRepository.getHiddenCategoryIds(providerId, ContentType.LIVE),
+                preferencesRepository.getHiddenCategoryIds(providerId, ContentType.MOVIE),
+                preferencesRepository.getHiddenCategoryIds(providerId, ContentType.SERIES)
+            ) { channelIds, liveCategoryIds, movieCategoryIds, seriesCategoryIds ->
+                providerId to FavoriteVisibility(
+                    channelIds = channelIds,
+                    liveCategoryIds = liveCategoryIds,
+                    movieCategoryIds = movieCategoryIds,
+                    seriesCategoryIds = seriesCategoryIds
+                )
+            }
+        }
+        return combine(providerVisibilityFlows) { providerVisibility ->
+            providerVisibility.toMap()
+        }
+    }
+
+    private data class FavoriteVisibility(
+        val channelIds: Set<Long>,
+        val liveCategoryIds: Set<Long>,
+        val movieCategoryIds: Set<Long>,
+        val seriesCategoryIds: Set<Long>
+    ) {
+        fun hides(item: FavoriteUiModel): Boolean = when (item.favorite.contentType) {
+            ContentType.LIVE ->
+                item.favorite.contentId in channelIds ||
+                    item.categoryId?.let { it in liveCategoryIds } == true
+            ContentType.MOVIE ->
+                item.categoryId?.let { it in movieCategoryIds } == true
+            ContentType.SERIES ->
+                item.categoryId?.let { it in seriesCategoryIds } == true
+            ContentType.VOD,
+            ContentType.SERIES_EPISODE -> false
         }
     }
 

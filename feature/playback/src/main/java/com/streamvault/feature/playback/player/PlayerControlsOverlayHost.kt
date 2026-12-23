@@ -74,6 +74,7 @@ internal fun PlayerControlsOverlayHost(
     onOpenEpisodes: () -> Unit,
     onOpenChapters: () -> Unit = {},
     onOpenPlaybackSettings: () -> Unit = {},
+    onOpenExternalPlayer: () -> Unit,
     showChapterSheet: Boolean = false,
     showPlaybackSettingsSheet: Boolean = false,
     onDismissVodSheet: () -> Unit = {},
@@ -130,7 +131,7 @@ internal fun PlayerControlsOverlayHost(
         videoQualityCount = availableVideoQualities.size,
         audioVideoSyncEnabled = audioVideoSyncEnabled,
         onlineSubtitleSearchAvailable = onlineSubtitleSearchAvailable,
-        showExternalPlayerAction = false,
+        showExternalPlayerAction = true,
         isCastConnected = isCastConnected
     )
 
@@ -204,7 +205,7 @@ internal fun PlayerControlsOverlayHost(
                 onToggleAspectRatio = viewModel::toggleAspectRatio,
                 onToggleMute = viewModel::toggleMute,
                 onEnterPictureInPicture = onEnterPictureInPicture,
-                onOpenExternalPlayer = {},
+                onOpenExternalPlayer = onOpenExternalPlayer,
                 onOpenEpisodes = onOpenEpisodes,
                 onOpenSplitScreen = onOpenSplitScreen,
                 onCast = { viewModel.castCurrentMedia(onOpenCastRouteChooser) },

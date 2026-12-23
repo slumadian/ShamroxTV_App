@@ -128,6 +128,7 @@ fun PlayerScreen(
     stremioPlaybackReference: StremioPlaybackReference? = null,
     stremioMediaRequestHeaders: Map<String, String> = emptyMap(),
     stremioInlineSubtitles: List<StremioSubtitlePlaybackSource> = emptyList(),
+    onOpenExternalPlayer: (String) -> Boolean,
     returnDestination: AppDestination? = null,
     onBack: () -> Unit,
     onNavigate: ((AppDestination) -> Unit)? = null,
@@ -889,6 +890,12 @@ fun PlayerScreen(
             onOpenEpisodes = { modalState = modalState.open(PlayerModal.EpisodePicker) },
             onOpenChapters = { modalState = modalState.open(PlayerModal.ChapterSelection) },
             onOpenPlaybackSettings = { modalState = modalState.open(PlayerModal.PlaybackSettings) },
+            onOpenExternalPlayer = {
+                val currentUrl = viewModel.currentResolvedPlaybackUrl
+                    .ifBlank { viewModel.currentStreamUrl }
+                    .ifBlank { streamUrl }
+                if (onOpenExternalPlayer(currentUrl)) viewModel.pause()
+            },
             showChapterSheet = modalState.showChapterSelection,
             showPlaybackSettingsSheet = modalState.showPlaybackSettings,
             onDismissVodSheet = { modalState = modalState.dismiss() },

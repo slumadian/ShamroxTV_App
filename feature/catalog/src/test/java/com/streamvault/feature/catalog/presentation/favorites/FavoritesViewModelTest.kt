@@ -3,6 +3,7 @@ package com.streamvault.feature.catalog.presentation.favorites
 import android.content.Context
 import com.google.common.truth.Truth.assertThat
 import com.streamvault.data.preferences.PreferencesRepository
+import com.streamvault.domain.model.Channel
 import com.streamvault.domain.model.ContentType
 import com.streamvault.domain.model.Favorite
 import com.streamvault.domain.model.LegacyProvider
@@ -64,6 +65,8 @@ class FavoritesViewModelTest {
         whenever(favoriteRepository.getGroupFavoriteCounts(any<List<Long>>(), any()))
             .thenReturn(flowOf(emptyMap()))
         whenever(preferencesRepository.promotedLiveGroupIds).thenReturn(flowOf(emptySet()))
+        whenever(preferencesRepository.getHiddenChannelIds(any())).thenReturn(flowOf(emptySet()))
+        whenever(preferencesRepository.getHiddenCategoryIds(any(), any())).thenReturn(flowOf(emptySet()))
         whenever(playbackHistoryRepository.getRecentlyWatched(any())).thenReturn(flowOf(emptyList()))
         whenever(playbackHistoryRepository.getRecentlyWatchedByProvider(any(), any())).thenReturn(flowOf(emptyList()))
         whenever(getContinueWatching.invoke(any<Set<Long>>(), any(), any(), any()))
@@ -100,6 +103,62 @@ class FavoritesViewModelTest {
         assertThat(viewModel.uiState.value.selectedProviderScope)
             .isEqualTo(SavedLibraryProviderScope.ALL_PROVIDERS)
         assertThat(viewModel.uiState.value.selectedSort).isEqualTo(SavedLibrarySort.TITLE)
+    }
+
+    @Test
+    fun `hidden live channels and hidden category favorites are excluded`() = runTest {
+        val provider = LegacyProvider(
+            id = 7L,
+            name = "Fixture",
+            type = ProviderType.M3U,
+            serverUrl = "http://fixture.test"
+        )
+        val hiddenChannelFavorite = Favorite(
+            id = 101L,
+            providerId = provider.id,
+            contentId = 1001L,
+            contentType = ContentType.LIVE
+        )
+        val hiddenMovieFavorite = Favorite(
+            id = 102L,
+            providerId = provider.id,
+            contentId = 1002L,
+            contentType = ContentType.MOVIE
+        )
+        val visibleMovieFavorite = hiddenMovieFavorite.copy(id = 103L, contentId = 1003L)
+        whenever(channelRepository.getChannelsByIds(any())).thenReturn(
+            flowOf(listOf(Channel(id = 1001L, name = "Hidden channel", providerId = provider.id)))
+        )
+        whenever(movieRepository.getMoviesByIds(any())).thenReturn(
+            flowOf(
+                listOf(
+                    Movie(id = 1002L, name = "Hidden movie", categoryId = 20L, providerId = provider.id),
+                    Movie(id = 1003L, name = "Visible movie", categoryId = 21L, providerId = provider.id)
+                )
+            )
+        )
+        whenever(preferencesRepository.getHiddenChannelIds(provider.id)).thenReturn(flowOf(setOf(1001L)))
+        whenever(preferencesRepository.getHiddenCategoryIds(provider.id, ContentType.MOVIE))
+            .thenReturn(flowOf(setOf(20L)))
+
+        providers.value = listOf(provider)
+        activeProvider.value = provider
+        favorites.value = listOf(hiddenChannelFavorite, hiddenMovieFavorite, visibleMovieFavorite)
+        viewModel = FavoritesViewModel(
+            appContext = appContext,
+            favoriteRepository = favoriteRepository,
+            channelRepository = channelRepository,
+            movieRepository = movieRepository,
+            seriesRepository = seriesRepository,
+            playbackHistoryRepository = playbackHistoryRepository,
+            providerRepository = providerRepository,
+            preferencesRepository = preferencesRepository,
+            getContinueWatching = getContinueWatching,
+        )
+        advanceUntilIdle()
+
+        assertThat(viewModel.uiState.value.sections.flatMap { it.items }.map { it.favorite.contentId })
+            .containsExactly(1003L)
     }
 
     @Test

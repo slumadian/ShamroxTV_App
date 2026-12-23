@@ -1,9 +1,14 @@
 package com.streamvault.app.navigation
 
+import android.widget.Toast
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.compose.dropUnlessResumed
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
+import com.streamvault.app.R
+import com.streamvault.app.player.external.ExternalPlayerLauncher
+import com.streamvault.app.player.external.ExternalPlayerLaunchResult
 import com.streamvault.app.navigation.graph.registerLiveGraph
 import com.streamvault.app.ui.components.shell.AppNavigationChrome
 import com.streamvault.app.ui.components.shell.AppScreenScaffold
@@ -51,6 +56,24 @@ internal fun AppNavHost(
     onTopLevelDestinationRequested: (AppDestination) -> Unit,
     onCloseApp: () -> Unit
 ) {
+    val context = LocalContext.current
+    val onOpenExternalPlayer: (String) -> Boolean = { url ->
+        when (ExternalPlayerLauncher.launch(context, url)) {
+            is ExternalPlayerLaunchResult.Success -> true
+            is ExternalPlayerLaunchResult.InvalidUrl -> {
+                Toast.makeText(context, context.getString(R.string.player_unsafe_stream_url), Toast.LENGTH_SHORT).show()
+                false
+            }
+            is ExternalPlayerLaunchResult.NoHandler -> {
+                Toast.makeText(context, context.getString(R.string.player_no_external_player), Toast.LENGTH_SHORT).show()
+                false
+            }
+            is ExternalPlayerLaunchResult.Failed -> {
+                Toast.makeText(context, context.getString(R.string.player_external_launch_failed), Toast.LENGTH_SHORT).show()
+                false
+            }
+        }
+    }
     NavHost(
         navController = navController,
         startDestination = SystemRoutePatterns.WELCOME
@@ -140,7 +163,12 @@ internal fun AppNavHost(
             consumeSeriesPresentationHint = payloads::consumeSeriesPresentationHint,
             decodeDestination = AppRouteCodec::decode,
         )
-        registerPlaybackGraph(actions, playbackPlatformHost, payloads::consumePlayerRequest)
+        registerPlaybackGraph(
+            actions = actions,
+            platformHost = playbackPlatformHost,
+            onOpenExternalPlayer = onOpenExternalPlayer,
+            consumePlayerRequest = payloads::consumePlayerRequest
+        )
         registerSettingsGraph(
             actions = actions,
             platformHost = settingsPlatformHost,
