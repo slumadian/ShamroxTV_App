@@ -182,33 +182,6 @@ class PlaybackHistoryRepositoryImpl @Inject constructor(
         }
     }
 
-    override suspend fun importTraktHistory(history: PlaybackHistory,
-        identity: com.streamvault.domain.trakt.TraktMediaIdentity,
-        match: com.streamvault.domain.trakt.TraktHistoryMatch): Result<Boolean> {
-        return try {
-            if (preferencesRepository.isIncognitoMode.first()) return Result.success(false)
-            pendingProgressMutex.withLock {
-                val key = history.playbackKey()
-                val didImport = transactionRunner.inTransaction {
-                    val existing = pendingResumeUpdates[key]
-                        ?: dao.get(history.contentId, history.contentType.name, history.providerId)?.toDomain()
-                    val candidate = com.streamvault.domain.trakt.TraktHistoryMergePolicy.importCandidate(
-                        existing ?: history, identity, match) ?: return@inTransaction false
-                    val imported = candidate.copy(streamUrl = XtreamUrlFactory.sanitizePersistedStreamUrl(candidate.streamUrl, candidate.providerId))
-                    dao.insertOrUpdate(imported.toEntity())
-                    syncDenormalizedProgress(imported.contentId, imported.contentType, imported.providerId)
-                    true
-                }
-                if (didImport) clearPendingResumeUpdateLocked(key)
-                Result.success(didImport)
-            }
-        } catch (cancelled: CancellationException) {
-            throw cancelled
-        } catch (failure: Exception) {
-            Result.error("Failed to import Trakt history", failure)
-        }
-    }
-
     override suspend fun recordPlayback(history: PlaybackHistory): Result<Unit> {
         return try {
             if (isIncognito.value) {

@@ -29,10 +29,6 @@ interface PlaybackHistoryRepository {
     ): PlaybackHistory?
 
     suspend fun markAsWatched(history: PlaybackHistory): Result<Unit>
-    suspend fun importTraktHistory(history: PlaybackHistory,
-        identity: com.streamvault.domain.trakt.TraktMediaIdentity,
-        match: com.streamvault.domain.trakt.TraktHistoryMatch): Result<Boolean> =
-        Result.error("History import is unavailable")
     suspend fun recordPlayback(history: PlaybackHistory): Result<Unit>
     suspend fun updateResumePosition(history: PlaybackHistory): Result<Unit>
     suspend fun flushPendingProgress(): Result<Unit>

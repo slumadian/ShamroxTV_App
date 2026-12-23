@@ -1,5 +1,4 @@
 import java.util.Properties
-import java.net.URI
 import java.io.File
 import java.io.FileInputStream
 import java.io.Serializable
@@ -44,11 +43,7 @@ val xtreamSyncBenchmark = providers.gradleProperty("xtreamSyncBenchmark").orNull
 fun localProp(key: String): String =
     if (xtreamSyncBenchmark) "" else localProperties.getProperty(key, "")
 
-// Public app configuration; OAuth user credentials are never build inputs.
-val traktClientId = providers.environmentVariable("TRAKT_CLIENT_ID").orNull ?: localProp("trakt.client.id")
-val traktRedirectUri = providers.environmentVariable("TRAKT_REDIRECT_URI").orNull ?: localProp("trakt.redirect.uri")
 val opensubtitlesApiKey = providers.environmentVariable("OPENSUBTITLES_API_KEY").orNull
-val traktCallback = runCatching { URI(traktRedirectUri) }.getOrNull()
 fun buildStringLiteral(value: String): String = "\"" + value.replace("\\", "\\\\").replace("\"", "\\\"") + "\""
 
 fun computeOfficialSigningCertSha256(): String {
@@ -85,10 +80,6 @@ android {
         versionCode = 23
         versionName = "1.2.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-        buildConfigField("String", "TRAKT_CLIENT_ID", buildStringLiteral(traktClientId))
-        buildConfigField("String", "TRAKT_REDIRECT_URI", buildStringLiteral(traktRedirectUri))
-        manifestPlaceholders["traktCallbackHost"] = traktCallback?.host ?: "trakt-unconfigured.invalid"
-        manifestPlaceholders["traktCallbackPath"] = traktCallback?.rawPath?.takeIf(String::isNotBlank) ?: "/oauth/trakt/callback"
         providers.gradleProperty("compatApi").orNull?.let { expectedApi ->
             testInstrumentationRunnerArguments["expected_api"] = expectedApi
         }

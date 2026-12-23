@@ -83,11 +83,6 @@ import com.streamvault.domain.usecase.SearchContent
 import com.streamvault.domain.usecase.SearchContentScope
 import com.streamvault.domain.manager.RecordingManager
 import com.streamvault.domain.model.RecordingStatus
-import com.streamvault.domain.trakt.TraktFavorites
-import com.streamvault.domain.trakt.TraktFavoriteActionResult
-import com.streamvault.domain.trakt.TraktFavoriteFailure
-import com.streamvault.domain.trakt.TraktFavoriteIdentity
-import com.streamvault.domain.trakt.TraktFavoriteType
 import com.streamvault.domain.util.AdultContentVisibilityPolicy
 import com.streamvault.core.navigation.AppDestination
 import dagger.hilt.android.lifecycle.HiltViewModel
@@ -108,7 +103,6 @@ class SearchViewModel @Inject constructor(
     private val favoriteRepository: FavoriteRepository,
     private val categoryRepository: CategoryRepository,
     private val recordingManager: RecordingManager,
-    private val traktFavorites: TraktFavorites,
 ) : ViewModel() {
     private companion object {
         const val MAX_RESULTS_PER_SECTION = 120
@@ -305,8 +299,7 @@ class SearchViewModel @Inject constructor(
     fun toggleFavorite(
         contentId: Long,
         contentType: ContentType,
-        currentlyFavorite: Boolean,
-        tmdbId: Long? = null,
+        currentlyFavorite: Boolean
     ) {
         viewModelScope.launch {
             val providerId = _activeProviderId.value ?: return@launch
@@ -315,24 +308,6 @@ class SearchViewModel @Inject constructor(
                 favoriteRepository.removeFavorite(providerId, contentId, contentType)
             } else {
                 favoriteRepository.addFavorite(providerId, contentId, contentType)
-            }
-            val traktType = when (contentType) {
-                ContentType.MOVIE -> TraktFavoriteType.MOVIE
-                ContentType.SERIES -> TraktFavoriteType.SHOW
-                else -> null
-            }
-            tmdbId?.takeIf { it > 0L }?.let { id ->
-                traktType?.let { type ->
-                    when (val result = traktFavorites.setFavorited(TraktFavoriteIdentity(type, id), favorited)) {
-                        TraktFavoriteActionResult.Success -> Unit
-                        is TraktFavoriteActionResult.Failure -> if (
-                            result.reason != TraktFavoriteFailure.DISCONNECTED &&
-                            result.reason != TraktFavoriteFailure.INCOGNITO
-                        ) {
-                            _uiEvents.emit(CatalogUiEvent.ShowMessage(CatalogMessage.TraktFavoriteSyncFailed))
-                        }
-                    }
-                }
             }
         }
     }
@@ -580,8 +555,7 @@ fun SearchScreen(
                 viewModel.toggleFavorite(
                     actionsItemId,
                     actionsContentType,
-                    actionsIsFavorite,
-                    actionsMovie?.tmdbId ?: actionsSeries?.tmdbId,
+                    actionsIsFavorite
                 )
                 actionsIsFavorite = !actionsIsFavorite
             },

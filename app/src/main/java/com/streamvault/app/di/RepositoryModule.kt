@@ -35,7 +35,6 @@ import com.streamvault.domain.provider.ProviderSourceRegistry
 import com.streamvault.domain.provider.PlayerPlaybackResolver
 import com.streamvault.domain.settings.PlayerPreferences
 import com.streamvault.domain.settings.SettingsPreferences
-import com.streamvault.domain.trakt.TraktFeaturePreferences
 import com.streamvault.domain.sports.provider.SportsEventSourceSettings
 import com.streamvault.domain.sports.provider.SportsScoreSourceSettings
 import com.streamvault.domain.sports.provider.SportsStandingsSourceSettings
@@ -147,9 +146,6 @@ abstract class RepositoryModule {
 
     @Binds @Singleton
     abstract fun bindSettingsPreferences(impl: PreferencesRepository): SettingsPreferences
-
-    @Binds @Singleton
-    abstract fun bindTraktFeaturePreferences(impl: PreferencesRepository): TraktFeaturePreferences
 
     @Binds @Singleton
     abstract fun bindPlayerPreferences(impl: PreferencesRepository): PlayerPreferences

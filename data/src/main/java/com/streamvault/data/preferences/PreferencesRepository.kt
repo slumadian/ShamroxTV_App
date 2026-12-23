@@ -82,7 +82,6 @@ import com.streamvault.domain.model.TimeshiftBackendPreference
 import com.streamvault.domain.manager.ParentalPinVerifier
 import com.streamvault.domain.manager.ParentalControlSessionState
 import com.streamvault.domain.manager.ParentalControlSessionStore
-import com.streamvault.domain.trakt.TraktFeaturePreferences
 import java.security.SecureRandom
 import javax.crypto.SecretKeyFactory
 import javax.crypto.spec.PBEKeySpec
@@ -214,7 +213,7 @@ class PreferencesRepository @Inject constructor(
     private val playbackQualityPreferenceDao: PlaybackQualityPreferenceDao,
     private val searchHistoryDao: SearchHistoryDao,
     private val corruptionRecovery: PreferencesCorruptionRecovery
-) : ParentalControlSessionStore, ParentalPinVerifier, PlayerPreferences, TraktFeaturePreferences,
+) : ParentalControlSessionStore, ParentalPinVerifier, PlayerPreferences,
     SportsEventSourceSettings, SportsScoreSourceSettings, SportsStandingsSourceSettings, SportsMetadataSourceSettings {
     private val preferencesDataStore: DataStore<Preferences> by lazy {
         PreferenceDataStoreFactory.create(
@@ -2441,61 +2440,61 @@ class PreferencesRepository @Inject constructor(
         }
     }
 
-    override val showTraktTrendingMovies: Flow<Boolean> = context.dataStore.data.map { preferences ->
+    val showTraktTrendingMovies: Flow<Boolean> = context.dataStore.data.map { preferences ->
         preferences[PreferencesKeys.SHOW_TRAKT_TRENDING_MOVIES] ?: true
     }
 
-    override suspend fun setShowTraktTrendingMovies(enabled: Boolean) {
+    suspend fun setShowTraktTrendingMovies(enabled: Boolean) {
         context.dataStore.edit { preferences ->
             preferences[PreferencesKeys.SHOW_TRAKT_TRENDING_MOVIES] = enabled
         }
     }
 
-    override val showTraktPopularMovies: Flow<Boolean> = context.dataStore.data.map { preferences ->
+    val showTraktPopularMovies: Flow<Boolean> = context.dataStore.data.map { preferences ->
         preferences[PreferencesKeys.SHOW_TRAKT_POPULAR_MOVIES] ?: true
     }
 
-    override suspend fun setShowTraktPopularMovies(enabled: Boolean) {
+    suspend fun setShowTraktPopularMovies(enabled: Boolean) {
         context.dataStore.edit { preferences ->
             preferences[PreferencesKeys.SHOW_TRAKT_POPULAR_MOVIES] = enabled
         }
     }
 
-    override val showTraktTrendingSeries: Flow<Boolean> = context.dataStore.data.map { preferences ->
+    val showTraktTrendingSeries: Flow<Boolean> = context.dataStore.data.map { preferences ->
         preferences[PreferencesKeys.SHOW_TRAKT_TRENDING_SERIES] ?: true
     }
 
-    override suspend fun setShowTraktTrendingSeries(enabled: Boolean) {
+    suspend fun setShowTraktTrendingSeries(enabled: Boolean) {
         context.dataStore.edit { preferences ->
             preferences[PreferencesKeys.SHOW_TRAKT_TRENDING_SERIES] = enabled
         }
     }
 
-    override val showTraktPopularSeries: Flow<Boolean> = context.dataStore.data.map { preferences ->
+    val showTraktPopularSeries: Flow<Boolean> = context.dataStore.data.map { preferences ->
         preferences[PreferencesKeys.SHOW_TRAKT_POPULAR_SERIES] ?: true
     }
 
-    override suspend fun setShowTraktPopularSeries(enabled: Boolean) {
+    suspend fun setShowTraktPopularSeries(enabled: Boolean) {
         context.dataStore.edit { preferences ->
             preferences[PreferencesKeys.SHOW_TRAKT_POPULAR_SERIES] = enabled
         }
     }
 
-    override val scrobblingEnabled: Flow<Boolean> = context.dataStore.data.map { preferences ->
+    val scrobblingEnabled: Flow<Boolean> = context.dataStore.data.map { preferences ->
         preferences[PreferencesKeys.TRAKT_SCROBBLING_ENABLED] ?: true
     }
 
-    override suspend fun setScrobblingEnabled(enabled: Boolean) {
+    suspend fun setScrobblingEnabled(enabled: Boolean) {
         context.dataStore.edit { preferences ->
             preferences[PreferencesKeys.TRAKT_SCROBBLING_ENABLED] = enabled
         }
     }
 
-    override val historySyncEnabled: Flow<Boolean> = context.dataStore.data.map { preferences ->
+    val historySyncEnabled: Flow<Boolean> = context.dataStore.data.map { preferences ->
         preferences[PreferencesKeys.TRAKT_HISTORY_SYNC_ENABLED] ?: true
     }
 
-    override suspend fun setHistorySyncEnabled(enabled: Boolean) {
+    suspend fun setHistorySyncEnabled(enabled: Boolean) {
         context.dataStore.edit { preferences ->
             preferences[PreferencesKeys.TRAKT_HISTORY_SYNC_ENABLED] = enabled
         }

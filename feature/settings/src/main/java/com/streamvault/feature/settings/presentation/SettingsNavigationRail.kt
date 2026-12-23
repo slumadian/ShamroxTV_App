@@ -44,7 +44,6 @@ internal val SettingsCategory.icon: ImageVector get() = when (this) {
     SettingsCategory.BACKUP -> Icons.Rounded.CloudUpload
     SettingsCategory.GUIDE -> Icons.Rounded.CalendarMonth
     SettingsCategory.ABOUT -> Icons.Rounded.Info
-    SettingsCategory.TRAKT -> Icons.Rounded.AccountCircle
     SettingsCategory.SPORTS -> Icons.Rounded.SportsSoccer
 }
 

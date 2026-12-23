@@ -42,7 +42,6 @@ import com.streamvault.core.ui.device.rememberIsTelevisionDevice
 import com.streamvault.feature.catalog.presentation.components.CategoryRow
 import com.streamvault.feature.catalog.presentation.components.ContinueWatchingRow
 import com.streamvault.feature.catalog.presentation.components.MovieCard
-import com.streamvault.feature.catalog.presentation.components.TraktRatingSummary
 import com.streamvault.feature.catalog.presentation.components.SelectionChip
 import com.streamvault.feature.catalog.presentation.components.SelectionChipRow
 import com.streamvault.feature.catalog.presentation.components.SavedCategoryContextCard
@@ -377,9 +376,6 @@ private fun MoviesVodContent(
         else -> 300.dp
     }
     var showCategoryPicker by remember { mutableStateOf(false) }
-    val traktWatchlistLabel = stringResource(R.string.dashboard_trakt_watchlist_movies)
-    val traktTrendingLabel = stringResource(R.string.trakt_discovery_trending_movies)
-    val traktPopularLabel = stringResource(R.string.trakt_discovery_popular_movies)
     val favoriteMovies = uiState.moviesByCategory[uiState.favoriteCategoryName].orEmpty()
     val freshMovies = uiState.libraryLensRows[MovieLibraryLens.FRESH].orEmpty()
     val topRatedMovies = uiState.libraryLensRows[MovieLibraryLens.TOP_RATED].orEmpty()
@@ -473,15 +469,6 @@ private fun MoviesVodContent(
         categoryByName,
         uiState.parentalControlLevel,
         uiState.unlockedCategoryIds,
-        uiState.traktWatchlistConnected,
-        uiState.traktWatchlistCount,
-        uiState.traktTrendingCount,
-        uiState.traktPopularCount,
-        uiState.showTraktTrendingMovies,
-        uiState.showTraktPopularMovies,
-        traktTrendingLabel,
-        traktPopularLabel,
-        traktWatchlistLabel
     ) {
         buildList {
             visibleCategoryNames.forEach { name ->
@@ -498,33 +485,6 @@ private fun MoviesVodContent(
                             { onShowCategoryOptions(category.name) }
                         },
                         isLocked = lockedCategory != null
-                    )
-                )
-            }
-            if (uiState.traktWatchlistConnected) {
-                add(
-                    VodCategoryOption(
-                        name = traktWatchlistLabel,
-                        count = uiState.traktWatchlistCount,
-                        onClick = { onSelectCategory(VodBrowseDefaults.TRAKT_WATCHLIST_CATEGORY) }
-                    )
-                )
-            }
-            if (uiState.showTraktTrendingMovies) {
-                add(
-                    VodCategoryOption(
-                        name = traktTrendingLabel,
-                        count = uiState.traktTrendingCount,
-                        onClick = { onSelectCategory(VodBrowseDefaults.TRAKT_TRENDING_MOVIES_CATEGORY) }
-                    )
-                )
-            }
-            if (uiState.showTraktPopularMovies) {
-                add(
-                    VodCategoryOption(
-                        name = traktPopularLabel,
-                        count = uiState.traktPopularCount,
-                        onClick = { onSelectCategory(VodBrowseDefaults.TRAKT_POPULAR_MOVIES_CATEGORY) }
                     )
                 )
             }
@@ -618,35 +578,6 @@ private fun MoviesVodContent(
                                 onClick = { showCategoryPicker = true }
                             )
                         )
-                        if (uiState.traktWatchlistConnected) {
-                            add(
-                                VodActionChip(
-                                    key = VodBrowseDefaults.TRAKT_WATCHLIST_CATEGORY,
-                                    label = traktWatchlistLabel,
-                                    onClick = { onSelectCategory(VodBrowseDefaults.TRAKT_WATCHLIST_CATEGORY) }
-                                )
-                            )
-                        }
-                        if (uiState.showTraktTrendingMovies) {
-                            add(
-                                VodActionChip(
-                                    key = VodBrowseDefaults.TRAKT_TRENDING_MOVIES_CATEGORY,
-                                    label = traktTrendingLabel,
-                                    detail = uiState.traktTrendingCount.takeIf { it > 0 }?.toString(),
-                                    onClick = { onSelectCategory(VodBrowseDefaults.TRAKT_TRENDING_MOVIES_CATEGORY) }
-                                )
-                            )
-                        }
-                        if (uiState.showTraktPopularMovies) {
-                            add(
-                                VodActionChip(
-                                    key = VodBrowseDefaults.TRAKT_POPULAR_MOVIES_CATEGORY,
-                                    label = traktPopularLabel,
-                                    detail = uiState.traktPopularCount.takeIf { it > 0 }?.toString(),
-                                    onClick = { onSelectCategory(VodBrowseDefaults.TRAKT_POPULAR_MOVIES_CATEGORY) }
-                                )
-                            )
-                        }
                         if (favoriteMovies.isNotEmpty()) {
                             add(
                                 VodActionChip(
@@ -898,9 +829,6 @@ private fun MoviesVodContent(
             VodSectionHeader(
                 title = when (uiState.selectedCategory) {
                     uiState.fullLibraryCategoryName -> stringResource(R.string.library_full_browse_title_movies)
-                    VodBrowseDefaults.TRAKT_WATCHLIST_CATEGORY -> traktWatchlistLabel
-                    VodBrowseDefaults.TRAKT_TRENDING_MOVIES_CATEGORY -> traktTrendingLabel
-                    VodBrowseDefaults.TRAKT_POPULAR_MOVIES_CATEGORY -> traktPopularLabel
                     else -> uiState.selectedCategory ?: stringResource(R.string.nav_movies)
                 }
             )
@@ -1002,17 +930,7 @@ private fun MoviesVodContent(
                 ) {
                     AppMessageState(
                         title = stringResource(R.string.movies_no_found),
-                        subtitle = stringResource(
-                            when (uiState.selectedCategory) {
-                                VodBrowseDefaults.TRAKT_WATCHLIST_CATEGORY -> R.string.trakt_watchlist_movies_no_matches
-                                VodBrowseDefaults.TRAKT_TRENDING_MOVIES_CATEGORY,
-                                VodBrowseDefaults.TRAKT_POPULAR_MOVIES_CATEGORY -> if (
-                                    (uiState.selectedCategory == VodBrowseDefaults.TRAKT_TRENDING_MOVIES_CATEGORY && uiState.traktTrendingFailed) ||
-                                    (uiState.selectedCategory == VodBrowseDefaults.TRAKT_POPULAR_MOVIES_CATEGORY && uiState.traktPopularFailed)
-                                ) R.string.trakt_discovery_load_failed else R.string.trakt_discovery_movies_no_matches
-                                else -> R.string.movies_no_found_subtitle
-                            }
-                        )
+                        subtitle = stringResource(R.string.movies_no_found_subtitle)
                     )
                 }
             }
@@ -1110,9 +1028,6 @@ private fun MoviesVodClassicContent(
     val allLabel = stringResource(R.string.vod_classic_all)
     val continueLabel = stringResource(R.string.vod_classic_continue_watching)
     val recentLabel = stringResource(R.string.vod_classic_recently_added)
-    val traktWatchlistLabel = stringResource(R.string.dashboard_trakt_watchlist_movies)
-    val traktTrendingLabel = stringResource(R.string.trakt_discovery_trending_movies)
-    val traktPopularLabel = stringResource(R.string.trakt_discovery_popular_movies)
     val categoryByName = remember(uiState.providerCategories, uiState.categories, uiState.favoriteCategoryName) {
         buildMap<String, Category> {
             uiState.providerCategories.forEach { put(it.name, it) }
@@ -1203,9 +1118,6 @@ private fun MoviesVodClassicContent(
     }
 
     val selectedKey = when {
-        uiState.selectedCategory == VodBrowseDefaults.TRAKT_WATCHLIST_CATEGORY -> "trakt_watchlist"
-        uiState.selectedCategory == VodBrowseDefaults.TRAKT_TRENDING_MOVIES_CATEGORY -> "trakt_trending"
-        uiState.selectedCategory == VodBrowseDefaults.TRAKT_POPULAR_MOVIES_CATEGORY -> "trakt_popular"
         uiState.selectedCategory == uiState.favoriteCategoryName -> "favorites"
         uiState.selectedCategory == uiState.fullLibraryCategoryName && selectedFilterType == LibraryFilterType.IN_PROGRESS -> "continue"
         uiState.selectedCategory == uiState.fullLibraryCategoryName && selectedFilterType == LibraryFilterType.RECENTLY_UPDATED -> "recent"
@@ -1242,15 +1154,6 @@ private fun MoviesVodClassicContent(
             uiState.libraryCount,
             uiState.unlockedCategoryIds,
             uiState.parentalControlLevel,
-            uiState.traktWatchlistConnected,
-            uiState.traktWatchlistCount,
-            uiState.traktTrendingCount,
-            uiState.traktPopularCount,
-            uiState.showTraktTrendingMovies,
-            uiState.showTraktPopularMovies,
-            traktTrendingLabel,
-            traktPopularLabel,
-            traktWatchlistLabel
         ) {
             buildList {
                 add(
@@ -1271,39 +1174,6 @@ private fun MoviesVodClassicContent(
                         onClick = { onSelectCategory(uiState.favoriteCategoryName) }
                     )
                 )
-                if (uiState.traktWatchlistConnected) {
-                    add(
-                        VodClassicCategoryOption(
-                            key = "trakt_watchlist",
-                            label = traktWatchlistLabel,
-                            count = uiState.traktWatchlistCount,
-                            isSelected = selectedKey == "trakt_watchlist",
-                            onClick = { onSelectCategory(VodBrowseDefaults.TRAKT_WATCHLIST_CATEGORY) }
-                        )
-                    )
-                }
-                if (uiState.showTraktTrendingMovies) {
-                    add(
-                        VodClassicCategoryOption(
-                            key = "trakt_trending",
-                            label = traktTrendingLabel,
-                            count = uiState.traktTrendingCount,
-                            isSelected = selectedKey == "trakt_trending",
-                            onClick = { onSelectCategory(VodBrowseDefaults.TRAKT_TRENDING_MOVIES_CATEGORY) }
-                        )
-                    )
-                }
-                if (uiState.showTraktPopularMovies) {
-                    add(
-                        VodClassicCategoryOption(
-                            key = "trakt_popular",
-                            label = traktPopularLabel,
-                            count = uiState.traktPopularCount,
-                            isSelected = selectedKey == "trakt_popular",
-                            onClick = { onSelectCategory(VodBrowseDefaults.TRAKT_POPULAR_MOVIES_CATEGORY) }
-                        )
-                    )
-                }
                 add(
                     VodClassicCategoryOption(
                         key = "continue",
@@ -1363,9 +1233,6 @@ private fun MoviesVodClassicContent(
                     selectedKey == "all" -> allLabel
                     selectedKey == "continue" -> continueLabel
                     selectedKey == "recent" -> recentLabel
-                    selectedKey == "trakt_watchlist" -> traktWatchlistLabel
-                    selectedKey == "trakt_trending" -> traktTrendingLabel
-                    selectedKey == "trakt_popular" -> traktPopularLabel
                     else -> uiState.selectedCategory ?: allLabel
                 },
                 subtitle = stringResource(
@@ -1449,15 +1316,7 @@ private fun MoviesVodClassicContent(
                         AppMessageState(
                             title = stringResource(R.string.movies_no_found),
                             subtitle = stringResource(
-                                when (uiState.selectedCategory) {
-                                    VodBrowseDefaults.TRAKT_WATCHLIST_CATEGORY -> R.string.trakt_watchlist_movies_no_matches
-                                    VodBrowseDefaults.TRAKT_TRENDING_MOVIES_CATEGORY,
-                                    VodBrowseDefaults.TRAKT_POPULAR_MOVIES_CATEGORY -> if (
-                                        (uiState.selectedCategory == VodBrowseDefaults.TRAKT_TRENDING_MOVIES_CATEGORY && uiState.traktTrendingFailed) ||
-                                        (uiState.selectedCategory == VodBrowseDefaults.TRAKT_POPULAR_MOVIES_CATEGORY && uiState.traktPopularFailed)
-                                    ) R.string.trakt_discovery_load_failed else R.string.trakt_discovery_movies_no_matches
-                                    else -> R.string.vod_classic_empty_category
-                                }
+                                R.string.vod_classic_empty_category
                             )
                         )
                     }

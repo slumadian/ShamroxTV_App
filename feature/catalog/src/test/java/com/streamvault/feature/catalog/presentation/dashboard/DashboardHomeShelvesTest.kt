@@ -96,23 +96,6 @@ class DashboardHomeShelvesTest {
     }
 
     @Test
-    fun `resolveVisibleDashboardShelves shows Trakt watchlist shelves when they have content`() {
-        val uiState = DashboardUiState(
-            homeDashboardShelves = listOf(
-                AppHomeDashboardShelf.TRAKT_WATCHLIST_MOVIES,
-                AppHomeDashboardShelf.TRAKT_WATCHLIST_SERIES
-            ),
-            traktWatchlistMovies = listOf(Movie(id = 30L, name = "Watchlisted movie")),
-            traktWatchlistSeries = listOf(Series(id = 31L, name = "Watchlisted show"))
-        )
-
-        assertThat(resolveVisibleDashboardShelves(uiState)).containsExactly(
-            AppHomeDashboardShelf.TRAKT_WATCHLIST_MOVIES,
-            AppHomeDashboardShelf.TRAKT_WATCHLIST_SERIES
-        ).inOrder()
-    }
-
-    @Test
     fun `resolveVisibleDashboardShelves shows pinned categories when they have content`() {
         val uiState = DashboardUiState(
             homeDashboardShelves = listOf(AppHomeDashboardShelf.PINNED_CATEGORIES),

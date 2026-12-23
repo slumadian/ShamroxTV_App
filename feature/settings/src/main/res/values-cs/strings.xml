@@ -872,8 +872,6 @@
     <string name="settings_theme_vintage">Vintage</string>
     <string name="nav_addons">Doplňky Stremio</string>
     <string name="nav_extensions">Rozšíření</string>
-    <string name="dashboard_trakt_watchlist_movies">Filmy ve vašem seznamu sledovaných Trakt</string>
-    <string name="dashboard_trakt_watchlist_series">Televizní pořady ve vašem seznamu sledovaných Trakt</string>
 
     <string name="settings_sports_event_source">Zdroj sportovních událostí</string>
     <string name="settings_sports_event_source_automatic">Automaticky</string>
