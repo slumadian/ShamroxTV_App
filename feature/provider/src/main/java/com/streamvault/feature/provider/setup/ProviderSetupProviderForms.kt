@@ -197,67 +197,56 @@ internal fun ProviderFormContent(
             }
             HorizontalDivider(color = SurfaceHighlight.copy(alpha = 0.6f))
 
-            when (sourceType) {
-                SourceType.XTREAM -> XtreamProviderForm(
-                    uiState = uiState,
-                    isTelevisionDevice = isTelevisionDevice,
-                    serverUrl = serverUrl,
-                    onServerUrlChange = onServerUrlChange,
-                    username = username,
-                    onUsernameChange = onUsernameChange,
-                    password = password,
-                    onPasswordChange = onPasswordChange,
-                    options = advancedOptions,
-                    onLogin = onLoginXtream
-                )
-                SourceType.STALKER -> StalkerProviderForm(
-                    uiState = uiState,
-                    isTelevisionDevice = isTelevisionDevice,
-                    serverUrl = serverUrl,
-                    onServerUrlChange = onServerUrlChange,
-                    stalkerMacAddress = stalkerMacAddress,
-                    onStalkerMacAddressChange = onStalkerMacAddressChange,
-                    stalkerAuthMode = stalkerAuthMode,
-                    options = advancedOptions,
-                    onLogin = onLoginStalker,
-                    onRepair = onRepairStalker,
-                    onSelectProtocol = onSelectStalkerProtocolPreference,
-                    onSelectProfile = onSelectStalkerProfile
-                )
-                SourceType.M3U_URL -> M3uProviderForm(
-                    uiState = uiState,
-                    m3uUrl = m3uUrl,
-                    onM3uUrlChange = onM3uUrlChange,
-                    fileImportError = fileImportError,
-                    isFile = false,
-                    onFilePick = onFilePick,
-                    options = advancedOptions,
-                    onAdd = onAddM3u
-                )
-                SourceType.M3U_FILE -> M3uProviderForm(
-                    uiState = uiState,
-                    m3uUrl = m3uUrl,
-                    onM3uUrlChange = onM3uUrlChange,
-                    fileImportError = fileImportError,
-                    isFile = true,
-                    onFilePick = onFilePick,
-                    options = advancedOptions,
-                    onAdd = onAddM3u
-                )
-                SourceType.JELLYFIN -> JellyfinProviderSetupForm(
-                    uiState = uiState,
-                    serverUrl = serverUrl,
-                    onServerUrlChange = onServerUrlChange,
-                    username = username,
-                    onUsernameChange = onUsernameChange,
-                    password = password,
-                    onPasswordChange = onPasswordChange,
-                    name = name,
-                    onNameChange = onNameChange,
-                    quickConnectCode = quickConnectCode,
-                    onQuickConnectRequest = onQuickConnectRequest,
-                    onLogin = onLoginJellyfin
-                )
+            if (!uiState.isEditing || (uiState.selectedTab != 1 && uiState.selectedTab != 3)) {
+                when (sourceType) {
+                    SourceType.XTREAM -> XtreamProviderForm(
+                        uiState = uiState,
+                        isTelevisionDevice = isTelevisionDevice,
+                        serverUrl = serverUrl,
+                        onServerUrlChange = onServerUrlChange,
+                        username = username,
+                        onUsernameChange = onUsernameChange,
+                        password = password,
+                        onPasswordChange = onPasswordChange,
+                        options = advancedOptions,
+                        onLogin = onLoginXtream
+                    )
+                    SourceType.STALKER -> StalkerProviderForm(
+                        uiState = uiState,
+                        isTelevisionDevice = isTelevisionDevice,
+                        serverUrl = serverUrl,
+                        onServerUrlChange = onServerUrlChange,
+                        stalkerMacAddress = stalkerMacAddress,
+                        onStalkerMacAddressChange = onStalkerMacAddressChange,
+                        stalkerAuthMode = stalkerAuthMode,
+                        options = advancedOptions,
+                        onLogin = onLoginStalker,
+                        onRepair = onRepairStalker,
+                        onSelectProtocol = onSelectStalkerProtocolPreference,
+                        onSelectProfile = onSelectStalkerProfile
+                    )
+                    SourceType.M3U_URL -> M3uProviderForm(
+                        uiState = uiState,
+                        m3uUrl = m3uUrl,
+                        onM3uUrlChange = onM3uUrlChange,
+                        fileImportError = fileImportError,
+                        isFile = false,
+                        onFilePick = onFilePick,
+                        options = advancedOptions,
+                        onAdd = onAddM3u
+                    )
+                    SourceType.M3U_FILE -> M3uProviderForm(
+                        uiState = uiState,
+                        m3uUrl = m3uUrl,
+                        onM3uUrlChange = onM3uUrlChange,
+                        fileImportError = fileImportError,
+                        isFile = true,
+                        onFilePick = onFilePick,
+                        options = advancedOptions,
+                        onAdd = onAddM3u
+                    )
+                    SourceType.JELLYFIN -> Unit
+                }
             }
         }
     }

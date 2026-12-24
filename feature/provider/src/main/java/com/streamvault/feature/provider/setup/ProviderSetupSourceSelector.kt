@@ -47,33 +47,11 @@ internal fun SourceTypeTabRow(
                 onClick = { if (!isEditing) onSelect(SourceType.XTREAM) }
             )
         }
-        if (!isEditing || sourceType == SourceType.STALKER) {
-            TabButton(
-                text = androidx.compose.ui.res.stringResource(R.string.setup_stalker),
-                badge = androidx.compose.ui.res.stringResource(R.string.badge_beta),
-                isSelected = sourceType == SourceType.STALKER,
-                onClick = { if (!isEditing) onSelect(SourceType.STALKER) }
-            )
-        }
         if (!isEditing || sourceType == SourceType.M3U_URL) {
             TabButton(
                 text = androidx.compose.ui.res.stringResource(R.string.setup_tab_url),
                 isSelected = sourceType == SourceType.M3U_URL,
                 onClick = { if (!isEditing) onSelect(SourceType.M3U_URL) }
-            )
-        }
-        if (!isEditing || sourceType == SourceType.M3U_FILE) {
-            TabButton(
-                text = androidx.compose.ui.res.stringResource(R.string.setup_tab_file),
-                isSelected = sourceType == SourceType.M3U_FILE,
-                onClick = { if (!isEditing) onSelect(SourceType.M3U_FILE) }
-            )
-        }
-        if (!isEditing || sourceType == SourceType.JELLYFIN) {
-            TabButton(
-                text = androidx.compose.ui.res.stringResource(R.string.setup_tab_jellyfin),
-                isSelected = sourceType == SourceType.JELLYFIN,
-                onClick = { if (!isEditing) onSelect(SourceType.JELLYFIN) }
             )
         }
     }

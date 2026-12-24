@@ -62,16 +62,6 @@ internal fun SourceTypeSelectorPanel(
                     onClick = { onSelect(SourceType.XTREAM) }
                 )
             }
-            if (!isEditing || sourceType == SourceType.STALKER) {
-                SourceTypeCard(
-                    title = androidx.compose.ui.res.stringResource(R.string.setup_stalker),
-                    badge = androidx.compose.ui.res.stringResource(R.string.badge_beta),
-                    subtitle = androidx.compose.ui.res.stringResource(R.string.setup_info_stalker_body),
-                    selected = sourceType == SourceType.STALKER,
-                    enabled = !isEditing,
-                    onClick = { onSelect(SourceType.STALKER) }
-                )
-            }
             if (!isEditing || sourceType == SourceType.M3U_URL) {
                 SourceTypeCard(
                     title = androidx.compose.ui.res.stringResource(R.string.setup_tab_url),
@@ -79,24 +69,6 @@ internal fun SourceTypeSelectorPanel(
                     selected = sourceType == SourceType.M3U_URL,
                     enabled = !isEditing,
                     onClick = { onSelect(SourceType.M3U_URL) }
-                )
-            }
-            if (!isEditing || sourceType == SourceType.M3U_FILE) {
-                SourceTypeCard(
-                    title = androidx.compose.ui.res.stringResource(R.string.setup_tab_file),
-                    subtitle = androidx.compose.ui.res.stringResource(R.string.setup_file_browse_hint),
-                    selected = sourceType == SourceType.M3U_FILE,
-                    enabled = !isEditing,
-                    onClick = { onSelect(SourceType.M3U_FILE) }
-                )
-            }
-            if (!isEditing || sourceType == SourceType.JELLYFIN) {
-                SourceTypeCard(
-                    title = androidx.compose.ui.res.stringResource(R.string.setup_tab_jellyfin),
-                    subtitle = "Jellyfin media server",
-                    selected = sourceType == SourceType.JELLYFIN,
-                    enabled = !isEditing,
-                    onClick = { onSelect(SourceType.JELLYFIN) }
                 )
             }
             if (!isEditing) {

@@ -332,10 +332,9 @@ fun ProviderSetupScreen(
     // ?? Derived UI source type ????????????????????????????????????????????????
     val sourceType = when {
         selectedTab == 0 -> SourceType.XTREAM
-        selectedTab == 1 -> SourceType.STALKER
-        selectedTab == 3 -> SourceType.JELLYFIN
-        uiState.m3uTab == 1 -> SourceType.M3U_FILE
-        else -> SourceType.M3U_URL
+        selectedTab == 2 && uiState.m3uTab == 1 -> SourceType.M3U_FILE
+        selectedTab == 2 -> SourceType.M3U_URL
+        else -> SourceType.XTREAM
     }
 
     fun onSourceTypeSelected(type: SourceType) {
